@@ -89,6 +89,7 @@
       "min_price": 0,
       "max_price": 1000,
       "postcode": "3370",
+      "center_coordinates": [50.8473461, 4.8336178],
       "radius_km": 25,
       "telegram": true
     }
