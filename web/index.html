@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AddFinder</title><link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <header><div class="brand">◉ AddFinder</div><span>2dehands.be monitor</span></header>
+  <main>
+    <section id="login" class="panel">
+      <h1>Welkom bij AddFinder</h1><p>Meld je aan om je zoekacties te beheren.</p>
+      <form id="login-form"><label>Wachtwoord<input id="password" type="password" autocomplete="current-password" required></label><button>Inloggen</button><p id="login-error" class="error"></p></form>
+    </section>
+    <section id="app" hidden>
+      <div class="toolbar"><div><h1>Mijn zoekacties</h1><p id="status">Dashboard verbonden</p></div><button id="logout" class="secondary">Afmelden</button></div>
+      <div class="actions"><button id="add">+ Zoekactie</button><button id="run" class="secondary">Zoekronde starten</button><button id="refresh" class="secondary">Vernieuwen</button></div>
+      <section id="profiles" class="grid"></section>
+      <h2>Recente vondsten</h2><section id="results" class="panel"></section>
+      <p class="footnote">Zoekacties worden in GitHub opgeslagen. Een handmatige zoekronde wordt via GitHub Actions gestart.</p>
+    </section>
+    <dialog id="editor"><form id="edit-form" method="dialog">
+      <h2 id="editor-title">Zoekactie</h2><input type="hidden" id="profile-id">
+      <label>Naam<input id="name" required></label>
+      <label>Zoektermen (één per regel)<textarea id="terms" rows="5" required></textarea></label>
+      <label>Uitsluiten (één per regel)<textarea id="exclude" rows="3"></textarea></label>
+      <div class="two"><label>Minimumprijs (€)<input id="min-price" type="number" min="0"></label><label>Maximumprijs (€)<input id="max-price" type="number" min="0"></label></div>
+      <div class="two"><label>Postcode<input id="postcode"></label><label>Straal (km)<input id="radius" type="number" min="1"></label></div>
+      <label class="check"><input id="enabled" type="checkbox"> Zoekactie actief</label>
+      <label class="check"><input id="telegram" type="checkbox"> Telegrammeldingen</label>
+      <p class="footnote">Let op: straalfilter werkt alleen als de advertentie expliciete coördinaten bevat en het profiel een gevalideerd middelpunt heeft.</p>
+      <div class="actions"><button type="submit">Opslaan</button><button type="button" id="cancel" class="secondary">Annuleren</button></div>
+    </form></dialog>
+  </main>
+  <script src="app.js"></script>
+</body></html>

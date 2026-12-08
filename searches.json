@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "searches": [
+    {
+      "id": "kubota-minigraver",
+      "name": "Kubota / minigravers",
+      "enabled": true,
+      "terms": [
+        "Kubota U10-3",
+        "Kubota K008-3",
+        "Yanmar SV08",
+        "Yanmar SV05",
+        "Yanmar SV10",
+        "Schaeff TC08",
+        "Bobcat E08",
+        "Bobcat E10",
+        "Hitachi ZX10U",
+        "Takeuchi TB108",
+        "Wacker Neuson 803",
+        "Wacker Neuson ET08",
+        "Wacker Neuson EZ10",
+        "Caterpillar 300.9D",
+        "Kobelco SK08",
+        "Kobelco SK10SR",
+        "IHI 9VX",
+        "IHI 10VZ",
+        "Komatsu PC09",
+        "Sunward SWE08",
+        "Eurocomach ES10",
+        "minigraver"
+      ],
+      "exclude": [
+        "onderdelen",
+        "handleiding",
+        "stickers"
+      ],
+      "min_price": null,
+      "max_price": null,
+      "postcode": null,
+      "radius_km": null,
+      "telegram": true
+    },
+    {
+      "id": "sherpa",
+      "name": "Sherpa minilader",
+      "enabled": true,
+      "terms": [
+        "Sherpa"
+      ],
+      "exclude": [
+        "onderdelen",
+        "handleiding"
+      ],
+      "min_price": null,
+      "max_price": null,
+      "postcode": null,
+      "radius_km": null,
+      "category_prefix": "https://www.2dehands.be/v/zakelijke-goederen/",
+      "telegram": true
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5",
+      "enabled": true,
+      "terms": [
+        "PlayStation 5",
+        "Playstation5",
+        "PlayStation5",
+        "PS5 Pro",
+        "PlayStation 5 Pro",
+        "PS5 Slim",
+        "PlayStation 5 Slim",
+        "PS5 Digital Edition",
+        "PlayStation 5 Digital Edition",
+        "PS5 Disc Edition",
+        "PlayStation 5 Disc Edition",
+        "PS5 console",
+        "PS5 bundel",
+        "PS5 bundle",
+        "PS5"
+      ],
+      "exclude": [
+        "controller",
+        "hoesje",
+        "onderdeel",
+        "sticker",
+        "handleiding"
+      ],
+      "min_price": 0,
+      "max_price": 1000,
+      "postcode": "3370",
+      "radius_km": 25,
+      "telegram": true
+    }
+  ]
+}

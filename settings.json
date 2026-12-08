@@ -1,0 +1,8 @@
+{
+  "source": "2dehands",
+  "interval_minutes": 5,
+  "max_results_per_term": 100,
+  "request_timeout_seconds": 25,
+  "user_agent": "AddFinder/1.0 (personal listing monitor)",
+  "results_limit": 300
+}
