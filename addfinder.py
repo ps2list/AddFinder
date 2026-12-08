@@ -120,7 +120,14 @@ def notify(profile, listing):
         json={"chat_id": chat_id, "text": message, "disable_web_page_preview": False},
         timeout=20
     )
-    response.raise_for_status()
+    if response.status_code != 200:
+        try:
+            detail = response.json().get("description", "")
+        except Exception:
+            detail = response.text[:500]
+        raise RuntimeError(
+            f"Telegram sendMessage HTTP {response.status_code}: {detail}"
+        )
     payload = response.json()
     if not payload.get("ok"):
         raise RuntimeError("Telegram API rejected the notification")
