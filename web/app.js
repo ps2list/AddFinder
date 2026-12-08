@@ -14,5 +14,32 @@ $("logout").onclick=async()=>{await api("/api/logout",{method:"POST",body:"{}"})
 $("refresh").onclick=()=>refresh().catch(e=>alert(e.message));
 $("run").onclick=async()=>{try{await api("/api/run",{method:"POST",body:"{}"});alert("Zoekworkflow gestart in GitHub Actions.");}catch(e){alert(e.message)}};
 $("add").onclick=()=>edit(null);$("cancel").onclick=()=>$("editor").close();
-$("edit-form").onsubmit=e=>{e.preventDefault();const id=$("profile-id").value||$("name").value.toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const p={id,name:$("name").value.trim(),enabled:$("enabled").checked,terms:lines($("terms").value),exclude:lines($("exclude").value),min_price:$("min-price").value===""?null:Number($("min-price").value),max_price:$("max-price").value===""?null:Number($("max-price").value),postcode:$("postcode").value.trim()||null,radius_km:$("radius").value===""?null:Number($("radius").value),telegram:$("telegram").checked};const i=config.searches.findIndex(x=>x.id===id);if(i>=0)config.searches[i]=p;else config.searches.push(p);save()};
+$("edit-form").onsubmit=e=>{
+  e.preventDefault();
+
+  const id=$("profile-id").value ||
+    $("name").value.toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+
+  const i=config.searches.findIndex(x=>x.id===id);
+  const previous=i>=0 ? config.searches[i] : {};
+
+  const p={
+    ...previous,
+    id,
+    name:$("name").value.trim(),
+    enabled:$("enabled").checked,
+    terms:lines($("terms").value),
+    exclude:lines($("exclude").value),
+    min_price:$("min-price").value===""?null:Number($("min-price").value),
+    max_price:$("max-price").value===""?null:Number($("max-price").value),
+    postcode:$("postcode").value.trim()||null,
+    radius_km:$("radius").value===""?null:Number($("radius").value),
+    telegram:$("telegram").checked
+  };
+
+  if(i>=0) config.searches[i]=p;
+  else config.searches.push(p);
+
+  save();
+};e.preventDefault();const id=$("profile-id").value||$("name").value.toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const p={id,name:$("name").value.trim(),enabled:$("enabled").checked,terms:lines($("terms").value),exclude:lines($("exclude").value),min_price:$("min-price").value===""?null:Number($("min-price").value),max_price:$("max-price").value===""?null:Number($("max-price").value),postcode:$("postcode").value.trim()||null,radius_km:$("radius").value===""?null:Number($("radius").value),telegram:$("telegram").checked};const i=config.searches.findIndex(x=>x.id===id);if(i>=0)config.searches[i]=p;else config.searches.push(p);save()};
 boot();
