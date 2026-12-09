@@ -115,6 +115,22 @@
       "postcode": null,
       "radius_km": null,
       "telegram": true
+    },
+    {
+      "id": "kubota-onderdelen",
+      "name": "Kubota onderdelen",
+      "enabled": true,
+      "terms": [
+        "Kubota onderdelen",
+        "Kubota pieces",
+        "Kubota parts"
+      ],
+      "exclude": [],
+      "min_price": null,
+      "max_price": null,
+      "postcode": null,
+      "radius_km": null,
+      "telegram": true
     }
   ]
 }
