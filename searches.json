@@ -89,8 +89,28 @@
       "min_price": 0,
       "max_price": 1000,
       "postcode": "3370",
-      "center_coordinates": [50.8473461, 4.8336178],
+      "center_coordinates": [
+        50.8473461,
+        4.8336178
+      ],
       "radius_km": 25,
+      "telegram": true
+    },
+    {
+      "id": "hope",
+      "name": "Hope",
+      "enabled": true,
+      "terms": [
+        "Hope Tech",
+        "Hope V4",
+        "Hope GR4",
+        "Hope M4"
+      ],
+      "exclude": [],
+      "min_price": null,
+      "max_price": null,
+      "postcode": null,
+      "radius_km": null,
       "telegram": true
     }
   ]
