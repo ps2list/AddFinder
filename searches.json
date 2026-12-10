@@ -130,6 +130,24 @@
       "postcode": null,
       "radius_km": null,
       "telegram": true
+    },
+    {
+      "id": "ifor",
+      "name": "ifor",
+      "enabled": true,
+      "terms": [
+        "ifor",
+        "dieplader",
+        "kipper",
+        "kobalt",
+        "cobalt"
+      ],
+      "exclude": [],
+      "min_price": null,
+      "max_price": null,
+      "postcode": null,
+      "radius_km": null,
+      "telegram": true
     }
   ]
 }
