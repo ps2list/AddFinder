@@ -51,7 +51,6 @@
         "M10X"
       ],
       "exclude": [
-        "onderdelen",
         "handleiding"
       ],
       "min_price": null,
