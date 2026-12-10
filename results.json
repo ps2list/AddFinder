@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:35:56.929216+00:00",
+  "updated_at": "2026-12-10T08:38:31.314127+00:00",
   "items": [
     {
       "id": "ifor:3e2c71422eb46e8344a31269",
@@ -7,8 +7,9 @@
       "profile_name": "ifor",
       "title": "Mooie, nieuwe cobalt blauwe cardigan Xandres maat S",
       "url": "https://www.2dehands.be/v/kleding-dames/truien-en-vesten/m2474978330-mooie-nieuwe-cobalt-blauwe-cardigan-xandres-maat-s",
-      "price": 1500,
-      "found_at": "2026-12-10T08:35:56.929105+00:00"
+      "price": 15.0,
+      "price_label": "Bieden vanaf € 15",
+      "found_at": "2026-12-10T08:38:31.313982+00:00"
     },
     {
       "id": "ifor:f736e1551e31aa1834f31b57",
@@ -16,8 +17,9 @@
       "profile_name": "ifor",
       "title": "Portugese vaas met deksel, Pal Alcobaça 610",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-vazen/m2474985942-portugese-vaas-met-deksel-pal-alcobaca-610",
-      "price": 2500,
-      "found_at": "2026-12-10T08:35:56.929097+00:00"
+      "price": 25.0,
+      "price_label": "€ 25",
+      "found_at": "2026-12-10T08:38:31.313970+00:00"
     },
     {
       "id": "ifor:42dcb16d1cb12a4103583c66",
@@ -25,8 +27,9 @@
       "profile_name": "ifor",
       "title": "Theeservies",
       "url": "https://www.2dehands.be/v/huis-en-inrichting/keuken-servies/m2475025355-theeservies",
-      "price": 3000,
-      "found_at": "2026-12-10T08:35:56.929086+00:00"
+      "price": 30.0,
+      "price_label": "€ 30",
+      "found_at": "2026-12-10T08:38:31.313957+00:00"
     },
     {
       "id": "ifor:e0047f8c0f8a1fde741b465d",
@@ -35,7 +38,8 @@
       "title": "Samsung S26 ULTRA Cobalt violet 256 gb",
       "url": "https://www.2dehands.be/v/telecommunicatie/mobiele-telefoons-samsung/m2475028785-samsung-s26-ultra-cobalt-violet-256-gb",
       "price": 1100.0,
-      "found_at": "2026-12-10T08:35:56.929075+00:00"
+      "price_label": "€ 1.100",
+      "found_at": "2026-12-10T08:38:31.313944+00:00"
     },
     {
       "id": "ifor:ad31e534c0d0d47eda083a47",
@@ -43,8 +47,9 @@
       "profile_name": "ifor",
       "title": "JMLab Cobalt CC20, middenluidspreker voor thuisbioscoop.",
       "url": "https://www.2dehands.be/v/audio-tv-en-foto/luidsprekerboxen/m2475064330-jmlab-cobalt-cc20-middenluidspreker-voor-thuisbioscoop",
-      "price": 10000,
-      "found_at": "2026-12-10T08:35:56.929063+00:00"
+      "price": 100.0,
+      "price_label": "€ 100",
+      "found_at": "2026-12-10T08:38:31.313929+00:00"
     },
     {
       "id": "ifor:a6b985f97cc2739e92872f80",
@@ -52,8 +57,9 @@
       "profile_name": "ifor",
       "title": "Kobaltblauwe glazen fles",
       "url": "https://www.2dehands.be/v/huis-en-inrichting/woonaccessoires-overige/m2475124948-kobaltblauwe-glazen-fles",
-      "price": 500,
-      "found_at": "2026-12-10T08:35:56.929047+00:00"
+      "price": 5.0,
+      "price_label": "€ 5",
+      "found_at": "2026-12-10T08:38:31.313911+00:00"
     },
     {
       "id": "ifor:3e1e59b6382c69cbdeab2247",
@@ -61,8 +67,9 @@
       "profile_name": "ifor",
       "title": "Kobaltblauwe glazen vaas",
       "url": "https://www.2dehands.be/v/huis-en-inrichting/woonaccessoires-vazen/m2475125058-kobaltblauwe-glazen-vaas",
-      "price": 1500,
-      "found_at": "2026-12-10T08:35:56.929039+00:00"
+      "price": 15.0,
+      "price_label": "€ 15",
+      "found_at": "2026-12-10T08:38:31.313900+00:00"
     },
     {
       "id": "ifor:15e5372ee598339c96971b80",
@@ -70,8 +77,9 @@
       "profile_name": "ifor",
       "title": "Volledig servies",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-compleet/m2475132285-volledig-servies",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.929031+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:31.313889+00:00"
     },
     {
       "id": "ifor:28516b06d21c9b7624563810",
@@ -79,8 +87,9 @@
       "profile_name": "ifor",
       "title": "Aardewerken potten uit de Elzas",
       "url": "https://www.2dehands.be/v/tuin-en-terras/bloempotten/m2475167836-aardewerken-potten-uit-de-elzas",
-      "price": 3000,
-      "found_at": "2026-12-10T08:35:56.929017+00:00"
+      "price": 30.0,
+      "price_label": "Bieden vanaf € 30",
+      "found_at": "2026-12-10T08:38:31.313875+00:00"
     },
     {
       "id": "ifor:2a3cbf75bafd4780bb293b86",
@@ -89,7 +98,8 @@
       "title": "Noritake Vienna in cobalt, koffie en eetservies voor 12 pers",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-compleet/m2475169677-noritake-vienna-in-cobalt-koffie-en-eetservies-voor-12-pers",
       "price": 550.0,
-      "found_at": "2026-12-10T08:35:56.929006+00:00"
+      "price_label": "Bieden vanaf € 550",
+      "found_at": "2026-12-10T08:38:31.313862+00:00"
     },
     {
       "id": "ifor:bc1b02d9ad2d20b124918842",
@@ -98,7 +108,8 @@
       "title": "Vintage – 4 abstracte kunstprenten – jaren ’90",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/kunst-designobjecten/m2475190129-vintage-4-abstracte-kunstprenten-jaren-90",
       "price": 120.0,
-      "found_at": "2026-12-10T08:35:56.928993+00:00"
+      "price_label": "€ 120",
+      "found_at": "2026-12-10T08:38:31.313848+00:00"
     },
     {
       "id": "ifor:4c59769ca353d6f2716c65ef",
@@ -107,7 +118,8 @@
       "title": "Groot Porseleinen beeld \" Royal Dux \" Hoogte 48 CM",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-porselein/m2467240354-groot-porseleinen-beeld-royal-dux-hoogte-48-cm",
       "price": 200.0,
-      "found_at": "2026-12-10T08:35:56.928977+00:00"
+      "price_label": "€ 200",
+      "found_at": "2026-12-10T08:38:31.313830+00:00"
     },
     {
       "id": "ifor:681a647e7db4145840bed84b",
@@ -116,7 +128,8 @@
       "title": "parkieten alexander pyrrhura halsbandparkieten",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/vogels-parkieten-en-papegaaien/m2475227307-parkieten-alexander-pyrrhura-halsbandparkieten",
       "price": 750.0,
-      "found_at": "2026-12-10T08:35:56.928964+00:00"
+      "price_label": "Bieden vanaf € 750",
+      "found_at": "2026-12-10T08:38:31.313815+00:00"
     },
     {
       "id": "ifor:ac44c6d22cb42459c7510f83",
@@ -125,7 +138,8 @@
       "title": "Vaas bleu de Tours, Gustave Asch, zwaan Claude de France",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-vazen/m2475271853-vaas-bleu-de-tours-gustave-asch-zwaan-claude-de-france",
       "price": 265.0,
-      "found_at": "2026-12-10T08:35:56.928948+00:00"
+      "price_label": "€ 265",
+      "found_at": "2026-12-10T08:38:31.313798+00:00"
     },
     {
       "id": "ifor:7bddb0d4ef31a230ceb6313a",
@@ -133,8 +147,9 @@
       "profile_name": "ifor",
       "title": "Tafelbel",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/curiosa-en-brocante/m2475282564-tafelbel",
-      "price": 1200,
-      "found_at": "2026-12-10T08:35:56.928936+00:00"
+      "price": 12.0,
+      "price_label": "Bieden vanaf € 12",
+      "found_at": "2026-12-10T08:38:31.313784+00:00"
     },
     {
       "id": "ifor:f9bbc80bec1b1f598cb12d3f",
@@ -143,7 +158,8 @@
       "title": "Beyblade X BX-00 Cobalt Dragoon 2-60C Black B4 Limited Japan",
       "url": "https://www.2dehands.be/v/kinderen-en-baby-s/speelgoed-buiten-actiespeelgoed/m2475303004-beyblade-x-bx-00-cobalt-dragoon-2-60c-black-b4-limited-japan",
       "price": 140.0,
-      "found_at": "2026-12-10T08:35:56.928927+00:00"
+      "price_label": "Bieden vanaf € 140",
+      "found_at": "2026-12-10T08:38:31.313772+00:00"
     },
     {
       "id": "ifor:480f6ad8c2820083dbd3571b",
@@ -151,8 +167,9 @@
       "profile_name": "ifor",
       "title": "set prachtige wijnglazen en karaffen",
       "url": "https://www.2dehands.be/v/diversen/kerst/m2475311635-set-prachtige-wijnglazen-en-karaffen",
-      "price": 5000,
-      "found_at": "2026-12-10T08:35:56.928917+00:00"
+      "price": 50.0,
+      "price_label": "Bieden vanaf € 50",
+      "found_at": "2026-12-10T08:38:31.313760+00:00"
     },
     {
       "id": "ifor:4cf12e74268c05c275814ff4",
@@ -160,8 +177,9 @@
       "profile_name": "ifor",
       "title": "Boorsetjes professioneel",
       "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-handgereedschap/m2475352513-boorsetjes-professioneel",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.928907+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:31.313747+00:00"
     },
     {
       "id": "ifor:367b1745729e0d3357f320df",
@@ -169,8 +187,9 @@
       "profile_name": "ifor",
       "title": "kobaltblauw glazuur",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-vazen/m2475409201-kobaltblauw-glazuur",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.928893+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:31.313734+00:00"
     },
     {
       "id": "ifor:6b51f7293a75cd91793daea9",
@@ -178,8 +197,9 @@
       "profile_name": "ifor",
       "title": "Vintage bonbonnière - sierradendoos",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-porselein/m2475466805-vintage-bonbonniere-sierradendoos",
-      "price": 8000,
-      "found_at": "2026-12-10T08:35:56.928851+00:00"
+      "price": 80.0,
+      "price_label": "€ 80",
+      "found_at": "2026-12-10T08:38:31.313722+00:00"
     },
     {
       "id": "ifor:90aae07d73d5ce91467b5f99",
@@ -187,8 +207,9 @@
       "profile_name": "ifor",
       "title": "cobalt sierservies",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-los/m2475472162-cobalt-sierservies",
-      "price": 1500,
-      "found_at": "2026-12-10T08:35:56.928835+00:00"
+      "price": 15.0,
+      "price_label": "€ 15",
+      "found_at": "2026-12-10T08:38:31.313702+00:00"
     },
     {
       "id": "ifor:2cd1338fd5d990e09ec20ba4",
@@ -197,7 +218,8 @@
       "title": "Hapert 3-as kipper",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473637402-hapert-3-as-kipper",
       "price": 6500.0,
-      "found_at": "2026-12-10T08:35:56.928806+00:00"
+      "price_label": "€ 6.500",
+      "found_at": "2026-12-10T08:38:31.313672+00:00"
     },
     {
       "id": "ifor:412b5c4ee3b25bff54d31e6a",
@@ -205,8 +227,9 @@
       "profile_name": "ifor",
       "title": "Een blauw/wit sierschotel",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-los/m2473118927-een-blauw-wit-sierschotel",
-      "price": 3900,
-      "found_at": "2026-12-10T08:35:56.282165+00:00"
+      "price": 39.0,
+      "price_label": "Bieden vanaf € 39",
+      "found_at": "2026-12-10T08:38:30.580634+00:00"
     },
     {
       "id": "ifor:f06f0d1a0b5e26b379362924",
@@ -214,8 +237,9 @@
       "profile_name": "ifor",
       "title": "Machinetap doorlopende gaten M22 HSS 5% Cobalt DIN36B",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473261695-machinetap-doorlopende-gaten-m22-hss-5-cobalt-din36b",
-      "price": 4235,
-      "found_at": "2026-12-10T08:35:56.282157+00:00"
+      "price": 42.35,
+      "price_label": "€ 42,35",
+      "found_at": "2026-12-10T08:38:30.580623+00:00"
     },
     {
       "id": "ifor:299384a917dd944d0d4ffcde",
@@ -223,8 +247,9 @@
       "profile_name": "ifor",
       "title": "Machinetap doorlopende gaten M18 HSS 5% Cobalt DIN36B",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473261836-machinetap-doorlopende-gaten-m18-hss-5-cobalt-din36b",
-      "price": 2359,
-      "found_at": "2026-12-10T08:35:56.282148+00:00"
+      "price": 23.59,
+      "price_label": "€ 23,59",
+      "found_at": "2026-12-10T08:38:30.580612+00:00"
     },
     {
       "id": "ifor:6ddff27a84ece5c9d1ecf330",
@@ -232,8 +257,9 @@
       "profile_name": "ifor",
       "title": "Machinetap blinde gaten M8 HSS 5% Cobalt DIN371C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473262825-machinetap-blinde-gaten-m8-hss-5-cobalt-din371c",
-      "price": 1391,
-      "found_at": "2026-12-10T08:35:56.282140+00:00"
+      "price": 13.91,
+      "price_label": "€ 13,91",
+      "found_at": "2026-12-10T08:38:30.580602+00:00"
     },
     {
       "id": "ifor:9286d328e8cfb207deff69fb",
@@ -241,8 +267,9 @@
       "profile_name": "ifor",
       "title": "Machinetap blinde gaten M6 HSS 5% Cobalt DIN371C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473262982-machinetap-blinde-gaten-m6-hss-5-cobalt-din371c",
-      "price": 1210,
-      "found_at": "2026-12-10T08:35:56.282132+00:00"
+      "price": 12.1,
+      "price_label": "€ 12,10",
+      "found_at": "2026-12-10T08:38:30.580591+00:00"
     },
     {
       "id": "ifor:ec6082f7d2f05f95f9133f59",
@@ -250,8 +277,9 @@
       "profile_name": "ifor",
       "title": "Machinetap blinde gaten M5 HSS 5% Cobalt DIN371C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473263124-machinetap-blinde-gaten-m5-hss-5-cobalt-din371c",
-      "price": 1149,
-      "found_at": "2026-12-10T08:35:56.282123+00:00"
+      "price": 11.49,
+      "price_label": "€ 11,49",
+      "found_at": "2026-12-10T08:38:30.580581+00:00"
     },
     {
       "id": "ifor:39fc5ed4b0937ccef6ae95d5",
@@ -259,8 +287,9 @@
       "profile_name": "ifor",
       "title": "Machinetap blinde gaten M4 HSS 5% Cobalt DIN371C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473263245-machinetap-blinde-gaten-m4-hss-5-cobalt-din371c",
-      "price": 1029,
-      "found_at": "2026-12-10T08:35:56.282115+00:00"
+      "price": 10.29,
+      "price_label": "€ 10,29",
+      "found_at": "2026-12-10T08:38:30.580570+00:00"
     },
     {
       "id": "ifor:56ae3ca5d099bd5d08247cd0",
@@ -269,7 +298,8 @@
       "title": "Machinetap blinde gaten M33 HSS 5% Cobalt DIN376C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473263347-machinetap-blinde-gaten-m33-hss-5-cobalt-din376c",
       "price": 266.2,
-      "found_at": "2026-12-10T08:35:56.282107+00:00"
+      "price_label": "€ 266,20",
+      "found_at": "2026-12-10T08:38:30.580559+00:00"
     },
     {
       "id": "ifor:5c0031e3705af8f340108e54",
@@ -278,7 +308,8 @@
       "title": "Machinetap blinde gaten M30 HSS 5% Cobalt DIN376C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473263488-machinetap-blinde-gaten-m30-hss-5-cobalt-din376c",
       "price": 181.5,
-      "found_at": "2026-12-10T08:35:56.282098+00:00"
+      "price_label": "€ 181,50",
+      "found_at": "2026-12-10T08:38:30.580549+00:00"
     },
     {
       "id": "ifor:4ea3d7c6db01c309071f0201",
@@ -286,8 +317,9 @@
       "profile_name": "ifor",
       "title": "Machinetap blinde gaten M10 HSS 5% Cobalt DIN371C",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473263635-machinetap-blinde-gaten-m10-hss-5-cobalt-din371c",
-      "price": 1512,
-      "found_at": "2026-12-10T08:35:56.282090+00:00"
+      "price": 15.12,
+      "price_label": "€ 15,12",
+      "found_at": "2026-12-10T08:38:30.580538+00:00"
     },
     {
       "id": "ifor:d43efb2576ae6e0a88666cbe",
@@ -295,8 +327,9 @@
       "profile_name": "ifor",
       "title": "HSS metaalborenset kobalt split point 19 delig",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473273170-hss-metaalborenset-kobalt-split-point-19-delig",
-      "price": 3327,
-      "found_at": "2026-12-10T08:35:56.282081+00:00"
+      "price": 33.27,
+      "price_label": "€ 33,27",
+      "found_at": "2026-12-10T08:38:30.580528+00:00"
     },
     {
       "id": "ifor:9853456741c84a5a8549fc17",
@@ -304,8 +337,9 @@
       "profile_name": "ifor",
       "title": "Kernboor 19mm lengte 30mm HSS M35",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473288872-kernboor-19mm-lengte-30mm-hss-m35",
-      "price": 2541,
-      "found_at": "2026-12-10T08:35:56.282073+00:00"
+      "price": 25.41,
+      "price_label": "€ 25,41",
+      "found_at": "2026-12-10T08:38:30.580517+00:00"
     },
     {
       "id": "ifor:384f63af2367c53473532d7f",
@@ -313,8 +347,9 @@
       "profile_name": "ifor",
       "title": "Zaaglint 2080 x 20 x 0.9mm 10/14",
       "url": "https://www.2dehands.be/v/auto-diversen/overige-auto-diversen/m2473303718-zaaglint-2080-x-20-x-0-9mm-10-14",
-      "price": 3932,
-      "found_at": "2026-12-10T08:35:56.282064+00:00"
+      "price": 39.32,
+      "price_label": "€ 39,32",
+      "found_at": "2026-12-10T08:38:30.580506+00:00"
     },
     {
       "id": "ifor:5c7d31db85f0a0060846f77c",
@@ -322,8 +357,9 @@
       "profile_name": "ifor",
       "title": "Donker blauwe rok. Gevoerd. Maat: 40 met rits achteraan",
       "url": "https://www.2dehands.be/v/kleding-dames/rokken/m2473493113-donker-blauwe-rok-gevoerd-maat-40-met-rits-achteraan",
-      "price": 1100,
-      "found_at": "2026-12-10T08:35:56.282055+00:00"
+      "price": 11.0,
+      "price_label": "€ 11",
+      "found_at": "2026-12-10T08:38:30.580494+00:00"
     },
     {
       "id": "ifor:574ef05bef1fa469fcd292d7",
@@ -331,8 +367,9 @@
       "profile_name": "ifor",
       "title": "Halsbandparkieten 2026",
       "url": "https://www.2dehands.be/v/tickets-en-kaartjes/musea/m2443979303-halsbandparkieten-2026",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.282045+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:30.580483+00:00"
     },
     {
       "id": "ifor:6f7acc8efd085825206c4523",
@@ -340,8 +377,9 @@
       "profile_name": "ifor",
       "title": "Boîte Limoges F.M. – Kobalt & goud / Or",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-porselein/m2473611632-boite-limoges-f-m-kobalt-goud-or",
-      "price": 5500,
-      "found_at": "2026-12-10T08:35:56.282036+00:00"
+      "price": 55.0,
+      "price_label": "€ 55",
+      "found_at": "2026-12-10T08:38:30.580473+00:00"
     },
     {
       "id": "ifor:b00c9146972de29a0e312ad9",
@@ -349,8 +387,9 @@
       "profile_name": "ifor",
       "title": "Vintage paarse, mondgeblazen glazen vaas",
       "url": "https://www.2dehands.be/v/huis-en-inrichting/woonaccessoires-vazen/m2473665698-vintage-paarse-mondgeblazen-glazen-vaas",
-      "price": 2600,
-      "found_at": "2026-12-10T08:35:56.282024+00:00"
+      "price": 26.0,
+      "price_label": "Bieden vanaf € 26",
+      "found_at": "2026-12-10T08:38:30.580459+00:00"
     },
     {
       "id": "ifor:511570b021a32d7b2d78ec53",
@@ -358,8 +397,9 @@
       "profile_name": "ifor",
       "title": "Prachtige Weimar Kobalt Schaal",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-porselein/m2473870105-prachtige-weimar-kobalt-schaal",
-      "price": 9000,
-      "found_at": "2026-12-10T08:35:56.282015+00:00"
+      "price": 90.0,
+      "price_label": "Bieden vanaf € 90",
+      "found_at": "2026-12-10T08:38:30.580447+00:00"
     },
     {
       "id": "ifor:d6fc96d32f99347726854c7b",
@@ -367,8 +407,9 @@
       "profile_name": "ifor",
       "title": "(Az) oude kaiser yokohama porseleinen pronkvaas echt kobalt",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-vazen/m2473899266-az-oude-kaiser-yokohama-porseleinen-pronkvaas-echt-kobalt",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.282006+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:30.580434+00:00"
     },
     {
       "id": "ifor:7c8adbd8d1cb464d0210f9da",
@@ -377,7 +418,8 @@
       "title": "Vazen Limoges Castel Porselein 22k gold",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-porselein/m2473945234-vazen-limoges-castel-porselein-22k-gold",
       "price": 169.99,
-      "found_at": "2026-12-10T08:35:56.281992+00:00"
+      "price_label": "Bieden vanaf € 169,99",
+      "found_at": "2026-12-10T08:38:30.580419+00:00"
     },
     {
       "id": "ifor:a61c35a2cb85d32398db068a",
@@ -385,8 +427,9 @@
       "profile_name": "ifor",
       "title": "Kommetje / schaaltje Mitterteich Bavaria",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-los/m2474021900-kommetje-schaaltje-mitterteich-bavaria",
-      "price": 1400,
-      "found_at": "2026-12-10T08:35:56.281982+00:00"
+      "price": 14.0,
+      "price_label": "Bieden vanaf € 14",
+      "found_at": "2026-12-10T08:38:30.580408+00:00"
     },
     {
       "id": "ifor:6cb5b593f0fc971c77704145",
@@ -394,8 +437,9 @@
       "profile_name": "ifor",
       "title": "Kommetje / schaaltje Mitterteich Bavaria",
       "url": "https://www.2dehands.be/v/huis-en-inrichting/keuken-servies/m2474021955-kommetje-schaaltje-mitterteich-bavaria",
-      "price": 1400,
-      "found_at": "2026-12-10T08:35:56.281974+00:00"
+      "price": 14.0,
+      "price_label": "Bieden vanaf € 14",
+      "found_at": "2026-12-10T08:38:30.580395+00:00"
     },
     {
       "id": "ifor:488a37ae358ab1bf66a57033",
@@ -403,8 +447,9 @@
       "profile_name": "ifor",
       "title": "Set van 10 metaalzaagbladen RUKO Lengte 300 mm. (12 duim).",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-metaalbewerking/m2474475250-set-van-10-metaalzaagbladen-ruko-lengte-300-mm-12-duim",
-      "price": 1200,
-      "found_at": "2026-12-10T08:35:56.281964+00:00"
+      "price": 12.0,
+      "price_label": "€ 12",
+      "found_at": "2026-12-10T08:38:30.580383+00:00"
     },
     {
       "id": "ifor:aa840087f165707a014d4ef5",
@@ -413,7 +458,8 @@
       "title": "Oud kobalt PMR Bavaria Jaeger service 12 pers. 70 stuks",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-servies-compleet/m2474720951-oud-kobalt-pmr-bavaria-jaeger-service-12-pers-70-stuks",
       "price": 150.0,
-      "found_at": "2026-12-10T08:35:56.281955+00:00"
+      "price_label": "€ 150",
+      "found_at": "2026-12-10T08:38:30.580371+00:00"
     },
     {
       "id": "ifor:be54dc6b20aa80854e48b8dd",
@@ -421,8 +467,9 @@
       "profile_name": "ifor",
       "title": "Barmsijzen",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/vogels-overige-vogels/m2475359100-barmsijzen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:56.281906+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:30.580294+00:00"
     },
     {
       "id": "ifor:dff19f30630b0fe065209703",
@@ -431,7 +478,8 @@
       "title": "Weimar Porzellan – Echt Weimar Kobalt, model Jutta 521/66.",
       "url": "https://www.2dehands.be/v/antiek-en-kunst/antiek-schalen/m2472353946-weimar-porzellan-echt-weimar-kobalt-model-jutta-521-66",
       "price": 145.0,
-      "found_at": "2026-12-10T08:35:56.281847+00:00"
+      "price_label": "€ 145",
+      "found_at": "2026-12-10T08:38:30.580264+00:00"
     },
     {
       "id": "ifor:a2b431042b065ce087b520f1",
@@ -440,7 +488,8 @@
       "title": "KIPPER opbouw met schade",
       "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475351047-kipper-opbouw-met-schade",
       "price": 4235.0,
-      "found_at": "2026-12-10T08:35:55.892440+00:00"
+      "price_label": "€ 4.235",
+      "found_at": "2026-12-10T08:38:29.516398+00:00"
     },
     {
       "id": "ifor:3f6d9e37aea17476005be98a",
@@ -449,7 +498,8 @@
       "title": "KIPPER opbouw met schade",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475351579-kipper-opbouw-met-schade",
       "price": 4235.0,
-      "found_at": "2026-12-10T08:35:55.892433+00:00"
+      "price_label": "€ 4.235",
+      "found_at": "2026-12-10T08:38:29.516387+00:00"
     },
     {
       "id": "ifor:2cd2df6e9f4b0dfb68d0468c",
@@ -458,7 +508,8 @@
       "title": "Citroen jumpers kiepwagen",
       "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475391916-citroen-jumpers-kiepwagen",
       "price": 12200.0,
-      "found_at": "2026-12-10T08:35:55.892422+00:00"
+      "price_label": "€ 12.200",
+      "found_at": "2026-12-10T08:38:29.516374+00:00"
     },
     {
       "id": "ifor:8fa934cb7298239d966fbe94",
@@ -467,7 +518,8 @@
       "title": "3 kant kipper aanhangwagen (handmatig)- 2700kg mtm- Saris",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2475396452-3-kant-kipper-aanhangwagen-handmatig-2700kg-mtm-saris",
       "price": 2375.0,
-      "found_at": "2026-12-10T08:35:55.892412+00:00"
+      "price_label": "Bieden vanaf € 2.375",
+      "found_at": "2026-12-10T08:38:29.516337+00:00"
     },
     {
       "id": "ifor:3eaceedcd7b1849bb943afce",
@@ -475,8 +527,9 @@
       "profile_name": "ifor",
       "title": "ifor Williams rijplaten model TT 361 kipper",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangwagen-onderdelen/m2475413144-ifor-williams-rijplaten-model-tt-361-kipper",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892401+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516324+00:00"
     },
     {
       "id": "ifor:a912cacc39a28a49ee6bb926",
@@ -485,7 +538,8 @@
       "title": "Nissan Cabstar 2.5dCi Kipper | 122.000km",
       "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475415058-nissan-cabstar-2-5dci-kipper-122-000km",
       "price": 10950.0,
-      "found_at": "2026-12-10T08:35:55.892394+00:00"
+      "price_label": "€ 10.950",
+      "found_at": "2026-12-10T08:38:29.516315+00:00"
     },
     {
       "id": "ifor:ff03ef7ec09b941e4fe11cb1",
@@ -493,8 +547,9 @@
       "profile_name": "ifor",
       "title": "pletten van granen & peulgewassen",
       "url": "https://www.2dehands.be/v/diensten-en-vakmensen/overige-diensten/m2394098695-pletten-van-granen-peulgewassen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892386+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516304+00:00"
     },
     {
       "id": "ifor:9b120ddb49db25fab0b574b2",
@@ -503,7 +558,8 @@
       "title": "Boxer HT15 kipwagen / kipper NIEUW voor minitractor",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2475445596-boxer-ht15-kipwagen-kipper-nieuw-voor-minitractor",
       "price": 1995.0,
-      "found_at": "2026-12-10T08:35:55.892371+00:00"
+      "price_label": "Bieden vanaf € 1.995",
+      "found_at": "2026-12-10T08:38:29.516291+00:00"
     },
     {
       "id": "ifor:8d31803d9175c2a44fad392a",
@@ -512,7 +568,8 @@
       "title": "Kraffter 1.5 T kipper voor minitractor NIEUW",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2475446356-kraffter-1-5-t-kipper-voor-minitractor-nieuw",
       "price": 1750.0,
-      "found_at": "2026-12-10T08:35:55.892361+00:00"
+      "price_label": "Bieden vanaf € 1.750",
+      "found_at": "2026-12-10T08:38:29.516279+00:00"
     },
     {
       "id": "ifor:4ad51c0d3857b990977304e4",
@@ -521,7 +578,8 @@
       "title": "Aanhangwagen 3,5t kipper",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2475451790-aanhangwagen-3-5t-kipper",
       "price": 8499.0,
-      "found_at": "2026-12-10T08:35:55.892350+00:00"
+      "price_label": "€ 8.499",
+      "found_at": "2026-12-10T08:38:29.516266+00:00"
     },
     {
       "id": "ifor:2fd4754e4fbdf4533360a769",
@@ -529,8 +587,9 @@
       "profile_name": "ifor",
       "title": "BW Trailers - 2026 - kipper met opbouw aluminium - Nieuw",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2475466724-bw-trailers-2026-kipper-met-opbouw-aluminium-nieuw",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892342+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516255+00:00"
     },
     {
       "id": "ifor:9a527e62e74766bb4d6ec6c2",
@@ -539,7 +598,8 @@
       "title": "Scania P400 Kipper 6x4 Hiab 211-Ep 5 - Remote (bj 2013)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475472361-scania-p400-kipper-6x4-hiab-211-ep-5-remote-bj-2013",
       "price": 49900.0,
-      "found_at": "2026-12-10T08:35:55.892327+00:00"
+      "price_label": "Bieden vanaf € 49.900",
+      "found_at": "2026-12-10T08:38:29.516240+00:00"
     },
     {
       "id": "ifor:fb6b9ffc0ca1f4b0f8dc8893",
@@ -548,7 +608,8 @@
       "title": "aanhangwagen kipper",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2475472688-aanhangwagen-kipper",
       "price": 7500.0,
-      "found_at": "2026-12-10T08:35:55.892319+00:00"
+      "price_label": "€ 7.500",
+      "found_at": "2026-12-10T08:38:29.516229+00:00"
     },
     {
       "id": "ifor:9d045e71b8a19dd43a227452",
@@ -557,7 +618,8 @@
       "title": "MOL K85F/20T/37ST/2 (bj 2007)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475477895-mol-k85f-20t-37st-2-bj-2007",
       "price": 3450.0,
-      "found_at": "2026-12-10T08:35:55.892310+00:00"
+      "price_label": "Bieden vanaf € 3.450",
+      "found_at": "2026-12-10T08:38:29.516218+00:00"
     },
     {
       "id": "ifor:0ad3f1907d52f20b8a2a4151",
@@ -566,7 +628,8 @@
       "title": "Iveco Daily 35C12 Kipper Dubbellucht Kist 3,5t Trekhaak Airc",
       "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2475480551-iveco-daily-35c12-kipper-dubbellucht-kist-3-5t-trekhaak-airc",
       "price": 16900.0,
-      "found_at": "2026-12-10T08:35:55.892302+00:00"
+      "price_label": "€ 16.900",
+      "found_at": "2026-12-10T08:38:29.516207+00:00"
     },
     {
       "id": "ifor:86de6a73619061b957753670",
@@ -575,7 +638,8 @@
       "title": "MAN TGS 35.440 BL 8x4-4 (bj 2015)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475490410-man-tgs-35-440-bl-8x4-4-bj-2015",
       "price": 49850.0,
-      "found_at": "2026-12-10T08:35:55.892294+00:00"
+      "price_label": "Bieden vanaf € 49.850",
+      "found_at": "2026-12-10T08:38:29.516195+00:00"
     },
     {
       "id": "ifor:7325ad364c7c4d77b3080c11",
@@ -583,8 +647,9 @@
       "profile_name": "ifor",
       "title": "vrachtwagen nissan atleon",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475491908-vrachtwagen-nissan-atleon",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892285+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:29.516183+00:00"
     },
     {
       "id": "ifor:6eaff909420e0d2055ad94d0",
@@ -593,7 +658,8 @@
       "title": "Elektrische kipper aanhangwagen - ongeremd",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2470594117-elektrische-kipper-aanhangwagen-ongeremd",
       "price": 2895.0,
-      "found_at": "2026-12-10T08:35:55.892277+00:00"
+      "price_label": "€ 2.895",
+      "found_at": "2026-12-10T08:38:29.516174+00:00"
     },
     {
       "id": "ifor:525d38e3147687a91d92ca49",
@@ -602,7 +668,8 @@
       "title": "Dubbelas elektrische kipper aanhangwagen + opties",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2470935435-dubbelas-elektrische-kipper-aanhangwagen-opties",
       "price": 3645.0,
-      "found_at": "2026-12-10T08:35:55.892268+00:00"
+      "price_label": "€ 3.645",
+      "found_at": "2026-12-10T08:38:29.516163+00:00"
     },
     {
       "id": "ifor:2ebec91ae4e6bf8a3134bb12",
@@ -610,8 +677,9 @@
       "profile_name": "ifor",
       "title": "kipper 250x150  met loofnetten",
       "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/zeil-en-folie/m2443119624-kipper-250x150-met-loofnetten",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892258+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516151+00:00"
     },
     {
       "id": "ifor:23f40ea28ee2ba85fe182bcb",
@@ -620,7 +688,8 @@
       "title": "Brian james elecktrische kipper 3500kg",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2474475284-brian-james-elecktrische-kipper-3500kg",
       "price": 6400.0,
-      "found_at": "2026-12-10T08:35:55.892248+00:00"
+      "price_label": "€ 6.400",
+      "found_at": "2026-12-10T08:38:29.516140+00:00"
     },
     {
       "id": "ifor:b9cb70a797dc98376759746b",
@@ -628,8 +697,9 @@
       "profile_name": "ifor",
       "title": "BW Trailers kipper / gesloten / huif aanhanger / bakwagen",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2474338767-bw-trailers-kipper-gesloten-huif-aanhanger-bakwagen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892239+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516128+00:00"
     },
     {
       "id": "ifor:f4460337c57f08f1765e6bf5",
@@ -637,8 +707,9 @@
       "profile_name": "ifor",
       "title": "Volvo FMX 460 two-way tipper truck with KESLA ZT17 City cran",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2472789088-volvo-fmx-460-two-way-tipper-truck-with-kesla-zt17-city-cran",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.892228+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:29.516116+00:00"
     },
     {
       "id": "ifor:080bf55af44653126df97321",
@@ -647,7 +718,8 @@
       "title": "Eduard kipper kopen  -  Nu  nog voor gunstige prijzen",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2321881600-eduard-kipper-kopen-nu-nog-voor-gunstige-prijzen",
       "price": 2989.0,
-      "found_at": "2026-12-10T08:35:55.892184+00:00"
+      "price_label": "€ 2.989",
+      "found_at": "2026-12-10T08:38:29.516066+00:00"
     },
     {
       "id": "ifor:70b27e38bda7e8cc3a72ad4e",
@@ -656,7 +728,8 @@
       "title": "Ifor Williams gekeurde dieplader met loofnetten en oprijramp",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473101514-ifor-williams-gekeurde-dieplader-met-loofnetten-en-oprijramp",
       "price": 1999.99,
-      "found_at": "2026-12-10T08:35:55.439385+00:00"
+      "price_label": "€ 1.999,99",
+      "found_at": "2026-12-10T08:38:28.940307+00:00"
     },
     {
       "id": "ifor:00db22796f91f1cf19db237e",
@@ -665,7 +738,8 @@
       "title": "Dieplader te koop",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473140801-dieplader-te-koop",
       "price": 18000.0,
-      "found_at": "2026-12-10T08:35:55.439378+00:00"
+      "price_label": "Bieden vanaf € 18.000",
+      "found_at": "2026-12-10T08:38:28.940296+00:00"
     },
     {
       "id": "ifor:ee04d1c7dbd38ccaff5e7e95",
@@ -674,7 +748,8 @@
       "title": "VELDHUIZEN Dieplader Be Oplegger | 10 Meter | 2660KG Laadver",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2473501349-veldhuizen-dieplader-be-oplegger-10-meter-2660kg-laadver",
       "price": 9450.0,
-      "found_at": "2026-12-10T08:35:55.439370+00:00"
+      "price_label": "Bieden vanaf € 9.450",
+      "found_at": "2026-12-10T08:38:28.940286+00:00"
     },
     {
       "id": "ifor:c7ad4127843cfde76034e569",
@@ -682,8 +757,9 @@
       "profile_name": "ifor",
       "title": "Dieplader - ATS",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2451925744-dieplader-ats",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439362+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940274+00:00"
     },
     {
       "id": "ifor:a4bbfc801a515831278d5db6",
@@ -691,8 +767,9 @@
       "profile_name": "ifor",
       "title": "KEL-BERG 3 ASSER SEMIE HYDRAULISCH GESTUURD 3 ASSEN",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2473687368-kel-berg-3-asser-semie-hydraulisch-gestuurd-3-assen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439354+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940265+00:00"
     },
     {
       "id": "ifor:0727257d0a3509c4832b4480",
@@ -701,7 +778,8 @@
       "title": "Ifor Williams gekeurde dieplader met loofnetten en oprijramp",
       "url": "https://www.2dehands.be/v/auto-onderdelen/motor-en-toebehoren/m2473716569-ifor-williams-gekeurde-dieplader-met-loofnetten-en-oprijramp",
       "price": 1999.99,
-      "found_at": "2026-12-10T08:35:55.439345+00:00"
+      "price_label": "€ 1.999,99",
+      "found_at": "2026-12-10T08:38:28.940256+00:00"
     },
     {
       "id": "ifor:1ed170c5668a624e12c9efb2",
@@ -710,7 +788,8 @@
       "title": "Grote eenassige dieplader in perfecte staat",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473798417-grote-eenassige-dieplader-in-perfecte-staat",
       "price": 950.0,
-      "found_at": "2026-12-10T08:35:55.439337+00:00"
+      "price_label": "€ 950",
+      "found_at": "2026-12-10T08:38:28.940245+00:00"
     },
     {
       "id": "ifor:304749ea66277cae40336805",
@@ -718,8 +797,9 @@
       "profile_name": "ifor",
       "title": "corgi-toys 1104 corgi-toys 1128 vrachtwagen  dieplader kraan",
       "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2473833202-corgi-toys-1104-corgi-toys-1128-vrachtwagen-dieplader-kraan",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439328+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940234+00:00"
     },
     {
       "id": "ifor:7cc084f67df889f5b9f380c4",
@@ -727,8 +807,9 @@
       "profile_name": "ifor",
       "title": "dieplader",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2473837939-dieplader",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439320+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940225+00:00"
     },
     {
       "id": "ifor:ccd6cfd1e859bfb04ea399ab",
@@ -737,7 +818,8 @@
       "title": "Siku vrachtwagen 1.32",
       "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-50/m2473867991-siku-vrachtwagen-1-32",
       "price": 125.0,
-      "found_at": "2026-12-10T08:35:55.439312+00:00"
+      "price_label": "Bieden vanaf € 125",
+      "found_at": "2026-12-10T08:38:28.940215+00:00"
     },
     {
       "id": "ifor:7fde234e7a8c87ba45a66d62",
@@ -746,7 +828,8 @@
       "title": "VS-MONT VSAT02 (BELGIAN TRAILER IN PERFECT CONDITION / TRUCK",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2474074074-vs-mont-vsat02-belgian-trailer-in-perfect-condition-truck",
       "price": 84950.0,
-      "found_at": "2026-12-10T08:35:55.439301+00:00"
+      "price_label": "€ 84.950",
+      "found_at": "2026-12-10T08:38:28.940201+00:00"
     },
     {
       "id": "ifor:8d844beb24d2ab7a13a50c60",
@@ -754,8 +837,9 @@
       "profile_name": "ifor",
       "title": "Louault SR23 A-33 , Extendable (bj 2008)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2474128002-louault-sr23-a-33-extendable-bj-2008",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439288+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940185+00:00"
     },
     {
       "id": "ifor:4abb131d9b58c5793bce3dc6",
@@ -764,7 +848,8 @@
       "title": "Machinetransporter/dieplader Henra",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2474175936-machinetransporter-dieplader-henra",
       "price": 3950.0,
-      "found_at": "2026-12-10T08:35:55.439280+00:00"
+      "price_label": "Bieden vanaf € 3.950",
+      "found_at": "2026-12-10T08:38:28.940176+00:00"
     },
     {
       "id": "ifor:b44eb379880e5cf5bede3579",
@@ -772,8 +857,9 @@
       "profile_name": "ifor",
       "title": "Verzameling Tekno Modellen Scania Volvo",
       "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-50/m2474270126-verzameling-tekno-modellen-scania-volvo",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439272+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940164+00:00"
     },
     {
       "id": "ifor:fa5e95d562efd42357df0428",
@@ -782,7 +868,8 @@
       "title": "Dieplader te koop",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2473140201-dieplader-te-koop",
       "price": 18000.0,
-      "found_at": "2026-12-10T08:35:55.439264+00:00"
+      "price_label": "Bieden vanaf € 18.000",
+      "found_at": "2026-12-10T08:38:28.940154+00:00"
     },
     {
       "id": "ifor:d749cbfbd22d32ebfbd375ce",
@@ -790,8 +877,9 @@
       "profile_name": "ifor",
       "title": "Bruder vrachtwagen met dieplader",
       "url": "https://www.2dehands.be/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2474422452-bruder-vrachtwagen-met-dieplader",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439255+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940142+00:00"
     },
     {
       "id": "ifor:672fad317688e47822e2fb0c",
@@ -799,8 +887,9 @@
       "profile_name": "ifor",
       "title": "Nooteboom 4 assige aanhang dieplader LV 31,2 ton, ABS,",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-onderdelen-banden-velgen-en-assen/m2399519195-nooteboom-4-assige-aanhang-dieplader-lv-31-2-ton-abs",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439246+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940132+00:00"
     },
     {
       "id": "ifor:5aa330f094ab21e1b86fefad",
@@ -808,8 +897,9 @@
       "profile_name": "ifor",
       "title": "Gheysen Verpoort aanhang dieplader, 2 assen midden, wipkar",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2459391246-gheysen-verpoort-aanhang-dieplader-2-assen-midden-wipkar",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439238+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940123+00:00"
     },
     {
       "id": "ifor:f6d68108ff28568cff9a83c2",
@@ -817,8 +907,9 @@
       "profile_name": "ifor",
       "title": "Faymonville max 600 aanhang dieplader 4 as, nieuw staat !!",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-tractoren/m2427089740-faymonville-max-600-aanhang-dieplader-4-as-nieuw-staat",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439229+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.940114+00:00"
     },
     {
       "id": "ifor:9c70ccfbbc1253f9fe6b8071",
@@ -826,8 +917,9 @@
       "profile_name": "ifor",
       "title": "Bruder MAN dieplader met JBC MIDI CX",
       "url": "https://www.2dehands.be/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2474776807-bruder-man-dieplader-met-jbc-midi-cx",
-      "price": 7000,
-      "found_at": "2026-12-10T08:35:55.439221+00:00"
+      "price": 70.0,
+      "price_label": "€ 70",
+      "found_at": "2026-12-10T08:38:28.940104+00:00"
     },
     {
       "id": "ifor:482c549f7a208cea575006a3",
@@ -836,7 +928,8 @@
       "title": "HENRA PL2 dieplader — 2021 — 2000 kg — bijna nieuw",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2465616178-henra-pl2-dieplader-2021-2000-kg-bijna-nieuw",
       "price": 2600.0,
-      "found_at": "2026-12-10T08:35:55.439212+00:00"
+      "price_label": "€ 2.600",
+      "found_at": "2026-12-10T08:38:28.940093+00:00"
     },
     {
       "id": "ifor:7b471bd8fac16e88f5022a66",
@@ -844,8 +937,9 @@
       "profile_name": "ifor",
       "title": "te koop",
       "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelbouw-auto-s-en-voertuigen/m2474828215-te-koop",
-      "price": 5000,
-      "found_at": "2026-12-10T08:35:55.439200+00:00"
+      "price": 50.0,
+      "price_label": "€ 50",
+      "found_at": "2026-12-10T08:38:28.940079+00:00"
     },
     {
       "id": "ifor:fa582befac75527013c4d782",
@@ -853,8 +947,9 @@
       "profile_name": "ifor",
       "title": "Oprijplaten remorque of bestelwagen",
       "url": "https://www.2dehands.be/v/auto-diversen/autogereedschap/m2475213882-oprijplaten-remorque-of-bestelwagen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439184+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940060+00:00"
     },
     {
       "id": "ifor:4f070f1ab5db9299ffbe8286",
@@ -862,8 +957,9 @@
       "profile_name": "ifor",
       "title": "Faymonville STBZ-2VA UITSCHUIBAAR (bj 2004)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475214223-faymonville-stbz-2va-uitschuibaar-bj-2004",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439175+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940050+00:00"
     },
     {
       "id": "ifor:57bfa4dbd044fee65f2b42de",
@@ -872,7 +968,8 @@
       "title": "Uitzonderlijk vervoer signalisatie met zwaailichten",
       "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/bouwverlichting/m2471048295-uitzonderlijk-vervoer-signalisatie-met-zwaailichten",
       "price": 150.0,
-      "found_at": "2026-12-10T08:35:55.439166+00:00"
+      "price_label": "€ 150",
+      "found_at": "2026-12-10T08:38:28.940039+00:00"
     },
     {
       "id": "ifor:17fdce694ac39e855fe5a1eb",
@@ -880,8 +977,9 @@
       "profile_name": "ifor",
       "title": "Noyens 2 ASSER SEMIE HYDRAULISCH GESTUURD (bj 2020)",
       "url": "https://www.2dehands.be/v/auto-s/vrachtwagens/m2475229415-noyens-2-asser-semie-hydraulisch-gestuurd-bj-2020",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439145+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.940007+00:00"
     },
     {
       "id": "ifor:8e4de524460ef529cae5ab0d",
@@ -889,8 +987,9 @@
       "profile_name": "ifor",
       "title": "Dieplader - platte kar - Plateau - Landbouw - Wagen",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2471095614-dieplader-platte-kar-plateau-landbouw-wagen",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:55.439115+00:00"
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:38:28.939980+00:00"
     },
     {
       "id": "ifor:143a9fac2d4f47043ee3823f",
@@ -899,7 +998,8 @@
       "title": "Ifor Williams HBX403",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2470663355-ifor-williams-hbx403",
       "price": 7850.0,
-      "found_at": "2026-12-10T08:35:54.825938+00:00"
+      "price_label": "€ 7.850",
+      "found_at": "2026-12-10T08:38:28.521648+00:00"
     },
     {
       "id": "ifor:6e74796ef9ded57f79bc0082",
@@ -908,7 +1008,8 @@
       "title": "Ifor williams ct 166g",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2470704154-ifor-williams-ct-166g",
       "price": 9000.0,
-      "found_at": "2026-12-10T08:35:54.825928+00:00"
+      "price_label": "€ 9.000",
+      "found_at": "2026-12-10T08:38:28.521636+00:00"
     },
     {
       "id": "ifor:b47099e88907a9fd846679fd",
@@ -917,7 +1018,8 @@
       "title": "aanhangwagen",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2470854906-aanhangwagen",
       "price": 6500.0,
-      "found_at": "2026-12-10T08:35:54.825918+00:00"
+      "price_label": "€ 6.500",
+      "found_at": "2026-12-10T08:38:28.521626+00:00"
     },
     {
       "id": "ifor:4dafc8e0762a5af3251e205e",
@@ -926,7 +1028,8 @@
       "title": "ifor williams BV125 gesloten aanhangwagen in nieuwstaat",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2470963737-ifor-williams-bv125-gesloten-aanhangwagen-in-nieuwstaat",
       "price": 6500.0,
-      "found_at": "2026-12-10T08:35:54.825911+00:00"
+      "price_label": "Bieden vanaf € 6.500",
+      "found_at": "2026-12-10T08:38:28.521615+00:00"
     },
     {
       "id": "ifor:f8300d4208c2ff94566d171f",
@@ -935,7 +1038,8 @@
       "title": "paarden aanhangwagen",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2452852239-paarden-aanhangwagen",
       "price": 4800.0,
-      "found_at": "2026-12-10T08:35:54.825899+00:00"
+      "price_label": "Bieden vanaf € 4.800",
+      "found_at": "2026-12-10T08:38:28.521601+00:00"
     },
     {
       "id": "ifor:9104cdd94d1638979f8bf899",
@@ -944,7 +1048,8 @@
       "title": "ifor willams machinetransporter",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2472169218-ifor-willams-machinetransporter",
       "price": 3800.0,
-      "found_at": "2026-12-10T08:35:54.825891+00:00"
+      "price_label": "€ 3.800",
+      "found_at": "2026-12-10T08:38:28.521590+00:00"
     },
     {
       "id": "ifor:8546364ecf236108511dd5fc",
@@ -953,7 +1058,8 @@
       "title": "dakkoffer ifor williams",
       "url": "https://www.2dehands.be/v/auto-diversen/dakkoffers/m2472548222-dakkoffer-ifor-williams",
       "price": 180.0,
-      "found_at": "2026-12-10T08:35:54.825881+00:00"
+      "price_label": "€ 180",
+      "found_at": "2026-12-10T08:38:28.521579+00:00"
     },
     {
       "id": "ifor:0c0e9c7bc9ec92f3044d932a",
@@ -962,7 +1068,8 @@
       "title": "IFOR WILLIAMS paardenwagen",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2471619093-ifor-williams-paardenwagen",
       "price": 10700.0,
-      "found_at": "2026-12-10T08:35:54.825843+00:00"
+      "price_label": "Bieden vanaf € 10.700",
+      "found_at": "2026-12-10T08:38:28.521562+00:00"
     },
     {
       "id": "ifor:922776d160152cb9c0d6a323",
@@ -971,7 +1078,8 @@
       "title": "Ifor williams paardentrailer",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2464677599-ifor-williams-paardentrailer",
       "price": 4800.0,
-      "found_at": "2026-12-10T08:35:54.825836+00:00"
+      "price_label": "€ 4.800",
+      "found_at": "2026-12-10T08:38:28.521551+00:00"
     },
     {
       "id": "ifor:832790ba3066a63fb1d2209a",
@@ -980,7 +1088,8 @@
       "title": "Achterwaardse kipper Ifor Williams TT3621  3500 KG",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2411863504-achterwaardse-kipper-ifor-williams-tt3621-3500-kg",
       "price": 4650.0,
-      "found_at": "2026-12-10T08:35:54.825828+00:00"
+      "price_label": "€ 4.650",
+      "found_at": "2026-12-10T08:38:28.521541+00:00"
     },
     {
       "id": "ifor:028c366cbc41f5df64b5d9de",
@@ -989,7 +1098,8 @@
       "title": "Gekeurde Ifor Williams boxvan met oprijramp en deuren",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473101043-gekeurde-ifor-williams-boxvan-met-oprijramp-en-deuren",
       "price": 3999.99,
-      "found_at": "2026-12-10T08:35:54.825821+00:00"
+      "price_label": "€ 3.999,99",
+      "found_at": "2026-12-10T08:38:28.521530+00:00"
     },
     {
       "id": "ifor:96d946a469183601f0826740",
@@ -998,7 +1108,8 @@
       "title": "Ifor williams gp126 3500kg machinetransporter",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473424824-ifor-williams-gp126-3500kg-machinetransporter",
       "price": 3350.0,
-      "found_at": "2026-12-10T08:35:54.825805+00:00"
+      "price_label": "€ 3.350",
+      "found_at": "2026-12-10T08:38:28.521509+00:00"
     },
     {
       "id": "ifor:e751b2634f19fbac004570de",
@@ -1007,7 +1118,8 @@
       "title": "IFOR WILLIAMS PAARDEN  TRAILER 08/2025  !! NIEUWSTAAT !!",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2473467540-ifor-williams-paarden-trailer-08-2025-nieuwstaat",
       "price": 12950.0,
-      "found_at": "2026-12-10T08:35:54.825798+00:00"
+      "price_label": "€ 12.950",
+      "found_at": "2026-12-10T08:38:28.521499+00:00"
     },
     {
       "id": "ifor:8b15613b502cdd3bf123c218",
@@ -1016,7 +1128,8 @@
       "title": "Gesloten aanhangwagen Ifor Williams",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473834742-gesloten-aanhangwagen-ifor-williams",
       "price": 4250.0,
-      "found_at": "2026-12-10T08:35:54.825781+00:00"
+      "price_label": "€ 4.250",
+      "found_at": "2026-12-10T08:38:28.521476+00:00"
     },
     {
       "id": "ifor:e93af32f01f4023d920bd85f",
@@ -1025,7 +1138,8 @@
       "title": "Ifor williams kipper",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473963550-ifor-williams-kipper",
       "price": 5500.0,
-      "found_at": "2026-12-10T08:35:54.825773+00:00"
+      "price_label": "Bieden vanaf € 5.500",
+      "found_at": "2026-12-10T08:38:28.521463+00:00"
     },
     {
       "id": "ifor:c3c20510e8b5dbde94dc94fb",
@@ -1034,7 +1148,8 @@
       "title": "Ifor williams HB 505 alu bodem in top staat 2003",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2474125019-ifor-williams-hb-505-alu-bodem-in-top-staat-2003",
       "price": 4850.0,
-      "found_at": "2026-12-10T08:35:54.825764+00:00"
+      "price_label": "€ 4.850",
+      "found_at": "2026-12-10T08:38:28.521452+00:00"
     },
     {
       "id": "ifor:7e9670ebe9aef6d7f746467d",
@@ -1042,8 +1157,9 @@
       "profile_name": "ifor",
       "title": "Ifor williams HBX 511 vooruitloop 2022 in top staat",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m1394597932-ifor-williams-hbx-511-vooruitloop-2022-in-top-staat",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:54.825757+00:00"
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:28.521441+00:00"
     },
     {
       "id": "ifor:c7f939666e9c94bca9af183f",
@@ -1052,7 +1168,8 @@
       "title": "Ifor Williams 1,5 plaatsen/plaatsen",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m2473478532-ifor-williams-1-5-plaatsen-plaatsen",
       "price": 5900.0,
-      "found_at": "2026-12-10T08:35:54.825749+00:00"
+      "price_label": "€ 5.900",
+      "found_at": "2026-12-10T08:38:28.521432+00:00"
     },
     {
       "id": "ifor:314af9efda1b393a88b06103",
@@ -1060,8 +1177,9 @@
       "profile_name": "ifor",
       "title": "LOCATION REMORQUES PLATEAU 5M50 / 8M50",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2474746599-location-remorques-plateau-5m50-8m50",
-      "price": 7500,
-      "found_at": "2026-12-10T08:35:54.825739+00:00"
+      "price": 75.0,
+      "price_label": "€ 75",
+      "found_at": "2026-12-10T08:38:28.521417+00:00"
     },
     {
       "id": "ifor:8ea1a148e198c93e8a6f0556",
@@ -1070,7 +1188,8 @@
       "title": "Ifor williams HBX 511 2020 met vooruitloop",
       "url": "https://www.2dehands.be/v/dieren-en-toebehoren/paarden-en-pony-s-trailers-en-aanhangwagens/m1394597938-ifor-williams-hbx-511-2020-met-vooruitloop",
       "price": 10950.0,
-      "found_at": "2026-12-10T08:35:54.825722+00:00"
+      "price_label": "€ 10.950",
+      "found_at": "2026-12-10T08:38:28.521399+00:00"
     },
     {
       "id": "ifor:9da9bd464a9bbe2fceb1db6d",
@@ -1079,7 +1198,8 @@
       "title": "Aanhangwagen auto ambulance",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2473905635-aanhangwagen-auto-ambulance",
       "price": 6500.0,
-      "found_at": "2026-12-10T08:35:54.825714+00:00"
+      "price_label": "Bieden vanaf € 6.500",
+      "found_at": "2026-12-10T08:38:28.521388+00:00"
     },
     {
       "id": "ifor:bfd75a12288d82559f868dbb",
@@ -1088,7 +1208,8 @@
       "title": "TIRRAX Binnendraaier TX27H + machinetransporter IFOR WILLIAM",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475151479-tirrax-binnendraaier-tx27h-machinetransporter-ifor-william",
       "price": 33850.0,
-      "found_at": "2026-12-10T08:35:54.825706+00:00"
+      "price_label": "Bieden vanaf € 33.850",
+      "found_at": "2026-12-10T08:38:28.521377+00:00"
     },
     {
       "id": "ifor:abdf6892fb72554da4cd1822",
@@ -1097,7 +1218,8 @@
       "title": "TIRRAX Binnendraaier TX12H + machinetransporter IFOR WILLIAM",
       "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475151489-tirrax-binnendraaier-tx12h-machinetransporter-ifor-william",
       "price": 20900.0,
-      "found_at": "2026-12-10T08:35:54.825698+00:00"
+      "price_label": "Bieden vanaf € 20.900",
+      "found_at": "2026-12-10T08:38:28.521365+00:00"
     },
     {
       "id": "ifor:982647d4bce145fdb54f1ca3",
@@ -1106,7 +1228,8 @@
       "title": "Remorques voiture",
       "url": "https://www.2dehands.be/v/auto-diversen/aanhangers-en-bagagewagens/m2475196219-remorques-voiture",
       "price": 3200.0,
-      "found_at": "2026-12-10T08:35:54.825689+00:00"
+      "price_label": "Bieden vanaf € 3.200",
+      "found_at": "2026-12-10T08:38:28.521352+00:00"
     },
     {
       "id": "hope:fbe124a2dded031c9ad086db",
@@ -1115,7 +1238,8 @@
       "title": "Freins Hope",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsaccessoires-overige-fietsaccessoires/m2453547576-freins-hope",
       "price": 199.0,
-      "found_at": "2026-12-10T08:35:52.229116+00:00"
+      "price_label": "Bieden vanaf € 199",
+      "found_at": "2026-12-10T08:38:25.129858+00:00"
     },
     {
       "id": "hope:97b7c70064d10355113b7ecc",
@@ -1124,7 +1248,8 @@
       "title": "Yt tues core 4 2023",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-crossfietsen-en-bmx/m2457343429-yt-tues-core-4-2023",
       "price": 3500.0,
-      "found_at": "2026-12-10T08:35:52.229106+00:00"
+      "price_label": "€ 3.500",
+      "found_at": "2026-12-10T08:38:25.129843+00:00"
     },
     {
       "id": "hope:fac7bc1416c8aae69acd7707",
@@ -1133,7 +1258,8 @@
       "title": "Commencal furious-FRS",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2459556512-commencal-furious-frs",
       "price": 2499.0,
-      "found_at": "2026-12-10T08:35:52.229096+00:00"
+      "price_label": "Bieden vanaf € 2.499",
+      "found_at": "2026-12-10T08:38:25.129827+00:00"
     },
     {
       "id": "hope:69cfe0ff580cab3c388a258b",
@@ -1142,7 +1268,8 @@
       "title": "Trek Fuel exe 9.8 AXS Large 2023",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2466415738-trek-fuel-exe-9-8-axs-large-2023",
       "price": 2400.0,
-      "found_at": "2026-12-10T08:35:52.229076+00:00"
+      "price_label": "Bieden vanaf € 2.400",
+      "found_at": "2026-12-10T08:38:25.129808+00:00"
     },
     {
       "id": "hope:67ff6c1e94a330de5ad3d229",
@@ -1150,8 +1277,979 @@
       "profile_name": "Hope",
       "title": "Hope v4 rem klauwen mtb",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2475097907-hope-v4-rem-klauwen-mtb",
-      "price": 4000,
-      "found_at": "2026-12-10T08:35:52.229044+00:00"
+      "price": 40.0,
+      "price_label": "Bieden vanaf € 40",
+      "found_at": "2026-12-10T08:38:25.129776+00:00"
+    },
+    {
+      "id": "playstation-5:a0185c58b4ebd82b5eeb2b9a",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "Skylanders Imaginators & SuperChargers bundel (PS4)",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-4/m2473881156-skylanders-imaginators-superchargers-bundel-ps4",
+      "price": 25.0,
+      "price_label": "Bieden vanaf € 25",
+      "found_at": "2026-12-10T08:38:18.155093+00:00"
+    },
+    {
+      "id": "playstation-5:115ca01febc42b53423cb666",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "Watch Dogs Complete Trilogie Bundel (PS4)",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-4/m2473884090-watch-dogs-complete-trilogie-bundel-ps4",
+      "price": 12.0,
+      "price_label": "Bieden vanaf € 12",
+      "found_at": "2026-12-10T08:38:17.577049+00:00"
+    },
+    {
+      "id": "playstation-5:f7f9c814c0f97bc91a9cfe63",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "Assassin's Creed PS5 Bundel-Shadows, Black Flag, Valhalla …",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-5/m2473894713-assassin-s-creed-ps5-bundel-shadows-black-flag-valhalla",
+      "price": 85.0,
+      "price_label": "Bieden vanaf € 85",
+      "found_at": "2026-12-10T08:38:17.086756+00:00"
+    },
+    {
+      "id": "playstation-5:f6cd657847673ca27082428b",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "Assassin's Creed bundel- Ezio Collection, Black Flag,Odyssey",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-4/m2473878914-assassin-s-creed-bundel-ezio-collection-black-flag-odyssey",
+      "price": 30.0,
+      "price_label": "Bieden vanaf € 30",
+      "found_at": "2026-12-10T08:38:16.532670+00:00"
+    },
+    {
+      "id": "playstation-5:91424f18719a380b56d9108f",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "PS5 PRO gezocht aan correcte prijs",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-5/m2475427794-ps5-pro-gezocht-aan-correcte-prijs",
+      "price": 0.0,
+      "price_label": "Gratis",
+      "found_at": "2026-12-10T08:38:08.866007+00:00"
+    },
+    {
+      "id": "playstation-5:660a8a1cd8350b29cd13898e",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "Gt7 playstation5. 2x gespeeld zo goed als nieuw krasvrij 15€",
+      "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/verzamelkaartspellen-overige/m2466689023-gt7-playstation5-2x-gespeeld-zo-goed-als-nieuw-krasvrij-15",
+      "price": 15.0,
+      "price_label": "Bieden vanaf € 15",
+      "found_at": "2026-12-10T08:38:07.582031+00:00"
+    },
+    {
+      "id": "sherpa:febe98c95d3e98ca403a4cee",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidsteer mini backhoe",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2387151408-skidsteer-mini-backhoe",
+      "price": 1900.0,
+      "price_label": "€ 1.900",
+      "found_at": "2026-12-10T08:38:01.815616+00:00"
+    },
+    {
+      "id": "sherpa:1a504840a72e8047d07499c7",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Verlaagde zeefmachine DB-40LL voor te beladen met KNIKMOPS",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2401582788-verlaagde-zeefmachine-db-40ll-voor-te-beladen-met-knikmops",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:01.815596+00:00"
+    },
+    {
+      "id": "sherpa:98120bbbf90d04e16d7094df",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant SK252D Skidsteer +- 375u bj 2020",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2449388560-giant-sk252d-skidsteer-375u-bj-2020",
+      "price": 15000.0,
+      "price_label": "€ 15.000",
+      "found_at": "2026-12-10T08:38:01.815580+00:00"
+    },
+    {
+      "id": "sherpa:61bc808bb3f66a4c0f5d81d0",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "skidmate SM-480X mini skidsteer skidster bobcat giant Sherpa",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2460491156-skidmate-sm-480x-mini-skidsteer-skidster-bobcat-giant-sherpa",
+      "price": 12750.0,
+      "price_label": "€ 12.750",
+      "found_at": "2026-12-10T08:38:01.815566+00:00"
+    },
+    {
+      "id": "sherpa:77ba382f20bbc7975c9d9fb7",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidmate SM-480X skidster skidsteer giant sherpa",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-tractoren/m2460492078-skidmate-sm-480x-skidster-skidsteer-giant-sherpa",
+      "price": 12750.0,
+      "price_label": "€ 12.750",
+      "found_at": "2026-12-10T08:38:01.815554+00:00"
+    },
+    {
+      "id": "sherpa:8761a880317f54514e49f665",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "skidsteer Derette DRT380W + 7 aanbouwdelen",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2463108984-skidsteer-derette-drt380w-7-aanbouwdelen",
+      "price": 10500.0,
+      "price_label": "€ 10.500",
+      "found_at": "2026-12-10T08:38:01.815543+00:00"
+    },
+    {
+      "id": "sherpa:c15599478e7f554a5d4492b3",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "SKIDSTEER MCH TAURUS",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465192843-skidsteer-mch-taurus",
+      "price": 14500.0,
+      "price_label": "Bieden vanaf € 14.500",
+      "found_at": "2026-12-10T08:38:01.815530+00:00"
+    },
+    {
+      "id": "sherpa:4cdadbde153b5f22ca0a0fa9",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Sunward 2830 Skidsteer / Bobcat",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458189760-sunward-2830-skidsteer-bobcat",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:01.815510+00:00"
+    },
+    {
+      "id": "sherpa:4f08a00374a28ab882cacd5f",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Caterpillar track loader 249D 259D schranklader skidsteer",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470727571-caterpillar-track-loader-249d-259d-schranklader-skidsteer",
+      "price": 28500.0,
+      "price_label": "€ 28.500",
+      "found_at": "2026-12-10T08:38:01.815499+00:00"
+    },
+    {
+      "id": "sherpa:7d9efde20639e9e144382dad",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "WorkyQuad SSQ15D Skidsteer",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470800293-workyquad-ssq15d-skidsteer",
+      "price": 8950.0,
+      "price_label": "€ 8.950",
+      "found_at": "2026-12-10T08:38:01.815485+00:00"
+    },
+    {
+      "id": "sherpa:dda1bdba8e12a9d7f04d8e91",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant GS850 T skidsteer lader NIEUW",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471775042-giant-gs850-t-skidsteer-lader-nieuw",
+      "price": 19950.0,
+      "price_label": "Bieden vanaf € 19.950",
+      "found_at": "2026-12-10T08:38:01.815471+00:00"
+    },
+    {
+      "id": "sherpa:a76ee9af95e30ce254721c83",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Ironcub Skidsteer Nieuw",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472797829-ironcub-skidsteer-nieuw",
+      "price": 5000.0,
+      "price_label": "Bieden vanaf € 5.000",
+      "found_at": "2026-12-10T08:38:01.815451+00:00"
+    },
+    {
+      "id": "sherpa:3b4199749e775ad0641dff98",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE Skidsteer 23pk benzine MET bak en palletvorken PROMO!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458902887-nieuwe-skidsteer-23pk-benzine-met-bak-en-palletvorken-promo",
+      "price": 5999.0,
+      "price_label": "€ 5.999",
+      "found_at": "2026-12-10T08:38:01.815414+00:00"
+    },
+    {
+      "id": "sherpa:ab02d882d5ac2daffa89930c",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440800113-skidster",
+      "price": 5000.0,
+      "price_label": "Bieden vanaf € 5.000",
+      "found_at": "2026-12-10T08:38:00.757221+00:00"
+    },
+    {
+      "id": "sherpa:50c2897a754493b3803da03e",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "loader schranklader shovel skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2441698166-loader-schranklader-shovel-skidster",
+      "price": 2950.0,
+      "price_label": "€ 2.950",
+      "found_at": "2026-12-10T08:38:00.757210+00:00"
+    },
+    {
+      "id": "sherpa:9b703fb55c444ac13c2534ef",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Bobcat S70 ( Bj 2016 ) Schranklader / Kubota / Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2451726120-bobcat-s70-bj-2016-schranklader-kubota-skidster",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:38:00.757198+00:00"
+    },
+    {
+      "id": "sherpa:37a27c6c0702eb4a87ed5e2f",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE CMH skidster schranklader minishovel! PROMO!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2101001993-nieuwe-cmh-skidster-schranklader-minishovel-promo",
+      "price": 5999.0,
+      "price_label": "€ 5.999",
+      "found_at": "2026-12-10T08:38:00.757161+00:00"
+    },
+    {
+      "id": "sherpa:4554a383ce203dfa56d4cf84",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE skidster shovel miniloader diesel! PROMO",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465857324-nieuwe-skidster-shovel-miniloader-diesel-promo",
+      "price": 3799.0,
+      "price_label": "€ 3.799",
+      "found_at": "2026-12-10T08:38:00.757145+00:00"
+    },
+    {
+      "id": "sherpa:52db80726ea7935afab8b00c",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant skidster 251d | 400 uur",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787026-giant-skidster-251d-400-uur",
+      "price": 14000.0,
+      "price_label": "Bieden vanaf € 14.000",
+      "found_at": "2026-12-10T08:38:00.757133+00:00"
+    },
+    {
+      "id": "sherpa:ae01d00a20087ff6417973c0",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Sherpa 100 | diesel",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787768-sherpa-100-diesel",
+      "price": 10500.0,
+      "price_label": "Bieden vanaf € 10.500",
+      "found_at": "2026-12-10T08:38:00.757118+00:00"
+    },
+    {
+      "id": "sherpa:aeb0d4cd837ba9a11e50c18b",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Mestklem 90 Cm breed degelijk gebouwd.",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2450177461-mestklem-90-cm-breed-degelijk-gebouwd",
+      "price": 1499.0,
+      "price_label": "€ 1.499",
+      "found_at": "2026-12-10T08:38:00.757095+00:00"
+    },
+    {
+      "id": "sherpa:e06a99737c8e60ffaed7c34d",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant SK252D Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472415464-giant-sk252d-skidster",
+      "price": 15500.0,
+      "price_label": "€ 15.500",
+      "found_at": "2026-12-10T08:38:00.757080+00:00"
+    },
+    {
+      "id": "sherpa:70d4a6482d6addc0a1004ba2",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Boxer 532DX skidster/minishovel/shovel (bj 2008)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474422569-boxer-532dx-skidster-minishovel-shovel-bj-2008",
+      "price": 7950.0,
+      "price_label": "Bieden vanaf € 7.950",
+      "found_at": "2026-12-10T08:38:00.757046+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3986fdd3d93c45e75bb583fb",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Zoomlion ZE55 GU KUBOTA ENGINE - CE CERTIFIED",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212111-zoomlion-ze55-gu-kubota-engine-ce-certified",
+      "price": 39450.0,
+      "price_label": "Bieden vanaf € 39.450",
+      "found_at": "2026-12-10T08:37:59.678147+00:00"
+    },
+    {
+      "id": "kubota-minigraver:832c2d2c1082ebc28ba57aff",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson ET16",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212125-wacker-neuson-et16",
+      "price": 19950.0,
+      "price_label": "Bieden vanaf € 19.950",
+      "found_at": "2026-12-10T08:37:59.678132+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3fa7e8f693a224775eb2d70",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson ET16",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212136-wacker-neuson-et16",
+      "price": 18450.0,
+      "price_label": "Bieden vanaf € 18.450",
+      "found_at": "2026-12-10T08:37:59.678116+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9bd7fb50e5e9131774d8a4e5",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Zoomlion ZE18 GU KUBOTA ENGINE - CE CERTIFIED",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212146-zoomlion-ze18-gu-kubota-engine-ce-certified",
+      "price": 15450.0,
+      "price_label": "Bieden vanaf € 15.450",
+      "found_at": "2026-12-10T08:37:59.678100+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d23bec0efaaef8760a355d92",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Caterpillar Cat 301.4C Minigraver MARGE (bj 2011)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475263273-caterpillar-cat-301-4c-minigraver-marge-bj-2011",
+      "price": 12250.0,
+      "price_label": "Bieden vanaf € 12.250",
+      "found_at": "2026-12-10T08:37:59.678083+00:00"
+    },
+    {
+      "id": "kubota-minigraver:dc4043996b14a151c9525e61",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Takeuchi tb217r",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474254077-minigraver-takeuchi-tb217r",
+      "price": 19500.0,
+      "price_label": "Bieden vanaf € 19.500",
+      "found_at": "2026-12-10T08:37:59.678066+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d8ac32ce60034ae19b8f1cd3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "NIEUWE minigraver 800kg 70cm breedt! KNALPRIJS!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2373444225-nieuwe-minigraver-800kg-70cm-breedt-knalprijs",
+      "price": 3199.0,
+      "price_label": "€ 3.199",
+      "found_at": "2026-12-10T08:37:59.678035+00:00"
+    },
+    {
+      "id": "kubota-minigraver:71abc5786c292311d50c50b6",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "komatsu pc 03 minigraver. 800kg 80 cm breed.",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475404015-komatsu-pc-03-minigraver-800kg-80-cm-breed",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:59.678020+00:00"
+    },
+    {
+      "id": "kubota-minigraver:41e8bf24bcffcaea08375ade",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "3x 1200kg Minigraver bobcat e10z takeuchi 210 deurgatkraan",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475463719-3x-1200kg-minigraver-bobcat-e10z-takeuchi-210-deurgatkraan",
+      "price": 9750.0,
+      "price_label": "Bieden vanaf € 9.750",
+      "found_at": "2026-12-10T08:37:59.678005+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3a4cc06291357b4f7a5003cf",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "!gezocht!Bobcat.minigraver.schranklader.kniklader",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475488738-gezocht-bobcat-minigraver-schranklader-kniklader",
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:37:59.677991+00:00"
+    },
+    {
+      "id": "kubota-minigraver:5b1a7450b27ed9137b2b932f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R15 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447916552-rippa-r15-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 10500.0,
+      "price_label": "€ 10.500",
+      "found_at": "2026-12-10T08:37:59.677977+00:00"
+    },
+    {
+      "id": "kubota-minigraver:e104d41983dc105d0f8dd50b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R13 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447915011-rippa-r13-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 10990.0,
+      "price_label": "€ 10.990",
+      "found_at": "2026-12-10T08:37:59.677961+00:00"
+    },
+    {
+      "id": "kubota-minigraver:192b1859c666bb400d8b70c9",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R22 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447918413-rippa-r22-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 19995.0,
+      "price_label": "€ 19.995",
+      "found_at": "2026-12-10T08:37:59.677944+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3a95e48a603f90dd384819d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "RIPPA MINIGRAVER KUBOTA 1 ton met vele opties",
+      "url": "https://www.2dehands.be/v/diensten-en-vakmensen/verhuur-gereedschap-en-machines/m2423956855-rippa-minigraver-kubota-1-ton-met-vele-opties",
+      "price": 7950.0,
+      "price_label": "€ 7.950",
+      "found_at": "2026-12-10T08:37:59.677928+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c7aa2d1f0d449454829069e9",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R32 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447919948-rippa-r32-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 24400.0,
+      "price_label": "€ 24.400",
+      "found_at": "2026-12-10T08:37:59.677912+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2a00652911aa1626484a0347",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R06 MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447912130-rippa-r06-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 5495.0,
+      "price_label": "Bieden vanaf € 5.495",
+      "found_at": "2026-12-10T08:37:59.677895+00:00"
+    },
+    {
+      "id": "kubota-minigraver:88619022360a5813b0f4dd74",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E20Z Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2396695435-bobcat-e20z-minigraver",
+      "price": 15750.0,
+      "price_label": "€ 15.750",
+      "found_at": "2026-12-10T08:37:59.677879+00:00"
+    },
+    {
+      "id": "kubota-minigraver:e36bfdd5d9d39d35a9e69909",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "JCB 8018 2014/2500uren/uitschuifbare rupsen/3bakken inclu",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465191294-jcb-8018-2014-2500uren-uitschuifbare-rupsen-3bakken-inclu",
+      "price": 12000.0,
+      "price_label": "Bieden vanaf € 12.000",
+      "found_at": "2026-12-10T08:37:59.677862+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c8ae8fe082935413fa685820",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 minigraver",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2474978528-kubota-u10-3-minigraver",
+      "price": 8800.0,
+      "price_label": "Bieden vanaf € 8.800",
+      "found_at": "2026-12-10T08:37:59.677845+00:00"
+    },
+    {
+      "id": "kubota-minigraver:22cec5314fba046dc0bafc18",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Takeuchi TB250-2 minigraver (opbouw met Rototilt mogelijk)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420987683-takeuchi-tb250-2-minigraver-opbouw-met-rototilt-mogelijk",
+      "price": 49950.0,
+      "price_label": "€ 49.950",
+      "found_at": "2026-12-10T08:37:59.677823+00:00"
+    },
+    {
+      "id": "kubota-minigraver:bf8802f43c197844498aeb3b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Heftrucks",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474939717-veiling-heftrucks",
+      "price": 1000.0,
+      "price_label": "€ 1.000",
+      "found_at": "2026-12-10T08:37:59.677806+00:00"
+    },
+    {
+      "id": "kubota-minigraver:5ede23740a10c7eb7001701b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Heftrucks en Stapelaars",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474943916-veiling-heftrucks-en-stapelaars",
+      "price": 1000.0,
+      "price_label": "€ 1.000",
+      "found_at": "2026-12-10T08:37:59.677789+00:00"
+    },
+    {
+      "id": "kubota-minigraver:bd90bcd49e271c627b8021d0",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Minigravers",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474948447-veiling-minigravers",
+      "price": 1000.0,
+      "price_label": "€ 1.000",
+      "found_at": "2026-12-10T08:37:59.677767+00:00"
+    },
+    {
+      "id": "kubota-minigraver:71be8e69236f363943504a24",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Takeuchi TB217R minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473831324-takeuchi-tb217r-minigraver",
+      "price": 19750.0,
+      "price_label": "€ 19.750",
+      "found_at": "2026-12-10T08:37:59.677725+00:00"
+    },
+    {
+      "id": "kubota-minigraver:18f19792ca90f97557cfbb4a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "mini-pelle Komatsu PC09 de 2020",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453933703-mini-pelle-komatsu-pc09-de-2020",
+      "price": 8000.0,
+      "price_label": "Bieden vanaf € 8.000",
+      "found_at": "2026-12-10T08:37:57.622926+00:00"
+    },
+    {
+      "id": "kubota-minigraver:60f0eef90ff7bd38f0b026e7",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Komatsu pc09 met breekhamer (1 ton)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2467988863-komatsu-pc09-met-breekhamer-1-ton",
+      "price": 7950.0,
+      "price_label": "Bieden vanaf € 7.950",
+      "found_at": "2026-12-10T08:37:57.622887+00:00"
+    },
+    {
+      "id": "kubota-minigraver:7c17e41ca5e16e86275de9eb",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Cat 300.9D Caterpillar 300 9 D bagger minigraver, mini pelle",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/schaafmachines/m2456332154-cat-300-9d-caterpillar-300-9-d-bagger-minigraver-mini-pelle",
+      "price": 12750.0,
+      "price_label": "€ 12.750",
+      "found_at": "2026-12-10T08:37:55.951002+00:00"
+    },
+    {
+      "id": "kubota-minigraver:b6708d54bfadbc26ef96e31d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson 803 minigraver met snelwissel en 3 bakken",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2343535246-wacker-neuson-803-minigraver-met-snelwissel-en-3-bakken",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:55.031067+00:00"
+    },
+    {
+      "id": "kubota-minigraver:82e39b20d25d4f66762f6357",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver wacker neuson 803 / 132 bedrijfsuren / 2021",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470175574-minigraver-wacker-neuson-803-132-bedrijfsuren-2021",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:55.031054+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9ea299fcdb60e8768806c17d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "minigraver Wacker Neuson 803",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2461108011-minigraver-wacker-neuson-803",
+      "price": 6950.0,
+      "price_label": "€ 6.950",
+      "found_at": "2026-12-10T08:37:55.031038+00:00"
+    },
+    {
+      "id": "kubota-minigraver:1a360dde7716b001da9343c3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "minigraver Wacker Neuson 803 (2.045h)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420573176-minigraver-wacker-neuson-803-2-045h",
+      "price": 6950.0,
+      "price_label": "€ 6.950",
+      "found_at": "2026-12-10T08:37:55.031007+00:00"
+    },
+    {
+      "id": "kubota-minigraver:70fc81267757747bdef64dda",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Hitachi zx10u minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471762457-hitachi-zx10u-minigraver",
+      "price": 12950.0,
+      "price_label": "Bieden vanaf € 12.950",
+      "found_at": "2026-12-10T08:37:54.438103+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2998d1724bdc3a868e06f077",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 te HUUR",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2397771354-bobcat-e10-te-huur",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:54.130011+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9f239a3ad73efa1cd5a8e847",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat minigraver E10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2427992708-bobcat-minigraver-e10",
+      "price": 15000.0,
+      "price_label": "€ 15.000",
+      "found_at": "2026-12-10T08:37:54.129998+00:00"
+    },
+    {
+      "id": "kubota-minigraver:ea7f03dd1ca183e7fb0b0760",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10, minigraver 1000kg",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2433339906-bobcat-e10-minigraver-1000kg",
+      "price": 9500.0,
+      "price_label": "€ 9.500",
+      "found_at": "2026-12-10T08:37:54.129983+00:00"
+    },
+    {
+      "id": "kubota-minigraver:4357d4453b67c7924bc775a5",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440760201-bobcat-e10",
+      "price": 13000.0,
+      "price_label": "Bieden vanaf € 13.000",
+      "found_at": "2026-12-10T08:37:54.129970+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c4af7b8ebfaf1bef3b01d9f4",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10z Graafmachine 2023",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2442486064-bobcat-e10z-graafmachine-2023",
+      "price": 14350.0,
+      "price_label": "€ 14.350",
+      "found_at": "2026-12-10T08:37:54.129957+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3b470afcac5949a69ce83da4",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462835735-bobcat-e10",
+      "price": 11000.0,
+      "price_label": "€ 11.000",
+      "found_at": "2026-12-10T08:37:54.129944+00:00"
+    },
+    {
+      "id": "kubota-minigraver:94f077975ef1b3c173d2df70",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver 2026 50 uur DEMO",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463987951-bobcat-e10-z-minigraver-2026-50-uur-demo",
+      "price": 18950.0,
+      "price_label": "Bieden vanaf € 18.950",
+      "found_at": "2026-12-10T08:37:54.129930+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3f067183dcbb06c754288a9f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Bobcat E10 ( Bj 2022 ) Minikraan / Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2464746329-minigraver-bobcat-e10-bj-2022-minikraan-graafmachine",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:54.129914+00:00"
+    },
+    {
+      "id": "kubota-minigraver:191f8ed3eb5f6fe32dee3a20",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rupsen Bobcat gebruikt",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-onderdelen/m2470551049-rupsen-bobcat-gebruikt",
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:37:54.129903+00:00"
+    },
+    {
+      "id": "kubota-minigraver:86b1954a01cb72b8e3384e42",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10z Minigraver Minikraan 1700u Takeuchi Kubota",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471131167-bobcat-e10z-minigraver-minikraan-1700u-takeuchi-kubota",
+      "price": 10500.0,
+      "price_label": "€ 10.500",
+      "found_at": "2026-12-10T08:37:54.129890+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d7f8804d701c11f123704a7b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver NIEUW SLOOP / SORTEER functie hydrau",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472524292-bobcat-e10-z-minigraver-nieuw-sloop-sorteer-functie-hydrau",
+      "price": 22095.0,
+      "price_label": "Bieden vanaf € 22.095",
+      "found_at": "2026-12-10T08:37:54.129876+00:00"
+    },
+    {
+      "id": "kubota-minigraver:eb854dacad16cc5797356e80",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver 2026 - 120 uur €290 LEASE",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472794542-bobcat-e10-z-minigraver-2026-120-uur-290-lease",
+      "price": 18500.0,
+      "price_label": "Bieden vanaf € 18.500",
+      "found_at": "2026-12-10T08:37:54.129857+00:00"
+    },
+    {
+      "id": "kubota-minigraver:77fa1f67c19de2f44639a19c",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E 10z | NEW | CW05 snelwissel | E10 (bj 2025)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474399319-bobcat-e-10z-new-cw05-snelwissel-e10-bj-2025",
+      "price": 18995.0,
+      "price_label": "€ 18.995",
+      "found_at": "2026-12-10T08:37:54.129837+00:00"
+    },
+    {
+      "id": "kubota-minigraver:acd825633686ffbf6019068e",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E 10z | NEW | CW05 hydraulisch | E10 (bj 2025)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474453967-bobcat-e-10z-new-cw05-hydraulisch-e10-bj-2025",
+      "price": 20500.0,
+      "price_label": "€ 20.500",
+      "found_at": "2026-12-10T08:37:54.129820+00:00"
+    },
+    {
+      "id": "kubota-minigraver:b4b439a467e8cb8524239c46",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 minigravers van 2009, 2019 en 2020 in prima staat",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2474581734-bobcat-e10-minigravers-van-2009-2019-en-2020-in-prima-staat",
+      "price": 7750.0,
+      "price_label": "€ 7.750",
+      "found_at": "2026-12-10T08:37:54.129800+00:00"
+    },
+    {
+      "id": "kubota-minigraver:1ab8ab4ce3039f02ddcc2d6c",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10 minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474739151-bobcat-e10-minigraver",
+      "price": 8500.0,
+      "price_label": "€ 8.500",
+      "found_at": "2026-12-10T08:37:54.129768+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f8782007d094c9c6bf9bc683",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location Minipelle 1T",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2402809097-location-minipelle-1t",
+      "price": 125.0,
+      "price_label": "€ 125",
+      "found_at": "2026-12-10T08:37:53.788114+00:00"
+    },
+    {
+      "id": "kubota-minigraver:6a695faa19724ebb0c4be123",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location minipelle 1T",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2362822179-location-minipelle-1t",
+      "price": 125.0,
+      "price_label": "€ 125",
+      "found_at": "2026-12-10T08:37:53.788083+00:00"
+    },
+    {
+      "id": "kubota-minigraver:180188e5ac743044469e8a0f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Nieuwe YANMAR SCHAEFF TC08 minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2191184382-nieuwe-yanmar-schaeff-tc08-minigraver",
+      "price": 12950.0,
+      "price_label": "€ 12.950",
+      "found_at": "2026-12-10T08:37:53.540129+00:00"
+    },
+    {
+      "id": "kubota-minigraver:0b4a767ea3f1c2b180045a63",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Opkapper Gezocht gevraagd minigraver  opknapper",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2459331761-opkapper-gezocht-gevraagd-minigraver-opknapper",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:52.586849+00:00"
+    },
+    {
+      "id": "kubota-minigraver:6a46a1f1f693f7cbc74cc3f3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (1)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2462008875-yanmar-sv08-2016-minigraver-2-graafbakken-1",
+      "price": 7950.0,
+      "price_label": "€ 7.950",
+      "found_at": "2026-12-10T08:37:52.257630+00:00"
+    },
+    {
+      "id": "kubota-minigraver:05d2dffbe771e73337665f31",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (2)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462009458-yanmar-sv08-2016-minigraver-2-graafbakken-2",
+      "price": 7950.0,
+      "price_label": "€ 7.950",
+      "found_at": "2026-12-10T08:37:52.257618+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3a6fadc8c437ecb863ba2b3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08-1A Minigraver / Graafmachine / Minikraan",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473875581-yanmar-sv08-1a-minigraver-graafmachine-minikraan",
+      "price": 7250.0,
+      "price_label": "Bieden vanaf € 7.250",
+      "found_at": "2026-12-10T08:37:52.257590+00:00"
+    },
+    {
+      "id": "kubota-minigraver:225d1eabb0722d4cfb39f39f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "MINI PELLE YANMAR SV08_1C",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463232460-mini-pelle-yanmar-sv08-1c",
+      "price": 11500.0,
+      "price_label": "€ 11.500",
+      "found_at": "2026-12-10T08:37:52.257559+00:00"
+    },
+    {
+      "id": "kubota-minigraver:03512eecb08225f9fd413d8f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota K008-3 (2018) Minigraver 2 graafbakken",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2462011430-kubota-k008-3-2018-minigraver-2-graafbakken",
+      "price": 8450.0,
+      "price_label": "€ 8.450",
+      "found_at": "2026-12-10T08:37:51.840744+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f423409de97a12fd0383344a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U-10-5 / U10 - 5 graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2408566173-kubota-u-10-5-u10-5-graafmachine",
+      "price": 15950.0,
+      "price_label": "€ 15.950",
+      "found_at": "2026-12-10T08:37:50.932149+00:00"
+    },
+    {
+      "id": "kubota-minigraver:fe30f0e9b869eea732493908",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location mini pelle kubota u10 - 3 godets",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/overige-doe-het-zelf-en-bouw/m2408725274-location-mini-pelle-kubota-u10-3-godets",
+      "price": 145.0,
+      "price_label": "€ 145",
+      "found_at": "2026-12-10T08:37:50.932132+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2cd0ef350256f1ef0618b90d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver compleet met oprijwagen",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2444456443-minigraver-compleet-met-oprijwagen",
+      "price": 17250.0,
+      "price_label": "€ 17.250",
+      "found_at": "2026-12-10T08:37:50.932118+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f0b5f762bac8537fe040e732",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota u10 Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2446087015-kubota-u10-minigraver",
+      "price": 6800.0,
+      "price_label": "Bieden vanaf € 6.800",
+      "found_at": "2026-12-10T08:37:50.932101+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2368758229f0ab9abbaefb06",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location Mini Pelle Kubota U10-3 1150kg",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2449687225-location-mini-pelle-kubota-u10-3-1150kg",
+      "price": 0.0,
+      "price_label": "Bieden",
+      "found_at": "2026-12-10T08:37:50.932087+00:00"
+    },
+    {
+      "id": "kubota-minigraver:83098ea81c8add1e0b32a02d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Servo Minigraver Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453884353-kubota-u10-3-servo-minigraver-graafmachine",
+      "price": 12950.0,
+      "price_label": "€ 12.950",
+      "found_at": "2026-12-10T08:37:50.932075+00:00"
+    },
+    {
+      "id": "kubota-minigraver:17e56396f9d4cb5093202923",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Minigraver – 471 Uur",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2454705364-kubota-u10-3-minigraver-471-uur",
+      "price": 14500.0,
+      "price_label": "€ 14.500",
+      "found_at": "2026-12-10T08:37:50.932063+00:00"
+    },
+    {
+      "id": "kubota-minigraver:66d9b9d1194914e9930a5a3e",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Kubota U10-3 / Minikraan / Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2458044064-minigraver-kubota-u10-3-minikraan-graafmachine",
+      "price": 0.0,
+      "price_label": "Zie omschrijving",
+      "found_at": "2026-12-10T08:37:50.932035+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9d2e904dd0d87e1c6f8e58d8",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota u10-3 minigraver/graafmachine ergo bediening",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465942402-kubota-u10-3-minigraver-graafmachine-ergo-bediening",
+      "price": 11250.0,
+      "price_label": "Bieden vanaf € 11.250",
+      "found_at": "2026-12-10T08:37:50.932023+00:00"
+    },
+    {
+      "id": "kubota-minigraver:02cfe7eaf6986feaad2ac10a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2466177341-kubota-u10-3-minigraver",
+      "price": 12750.0,
+      "price_label": "€ 12.750",
+      "found_at": "2026-12-10T08:37:50.932010+00:00"
+    },
+    {
+      "id": "kubota-minigraver:8a7d6e59eb986b250b37548a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 2019",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2475158363-kubota-u10-3-2019",
+      "price": 10500.0,
+      "price_label": "Bieden vanaf € 10.500",
+      "found_at": "2026-12-10T08:37:50.931977+00:00"
     },
     {
       "id": "hope:47019dfe0a8658f8018b9ef0",
@@ -1224,834 +2322,6 @@
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsonderdelen/m2474645849-hope-tech3-e4-durites-aviation",
       "price": 340.0,
       "found_at": "2026-12-10T08:35:51.989783+00:00"
-    },
-    {
-      "id": "playstation-5:91424f18719a380b56d9108f",
-      "profile_id": "playstation-5",
-      "profile_name": "PlayStation 5",
-      "title": "PS5 PRO gezocht aan correcte prijs",
-      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-5/m2475427794-ps5-pro-gezocht-aan-correcte-prijs",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:47.535702+00:00"
-    },
-    {
-      "id": "sherpa:febe98c95d3e98ca403a4cee",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidsteer mini backhoe",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2387151408-skidsteer-mini-backhoe",
-      "price": 1900.0,
-      "found_at": "2026-12-10T08:35:45.211053+00:00"
-    },
-    {
-      "id": "sherpa:1a504840a72e8047d07499c7",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Verlaagde zeefmachine DB-40LL voor te beladen met KNIKMOPS",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2401582788-verlaagde-zeefmachine-db-40ll-voor-te-beladen-met-knikmops",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:45.211034+00:00"
-    },
-    {
-      "id": "sherpa:98120bbbf90d04e16d7094df",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant SK252D Skidsteer +- 375u bj 2020",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2449388560-giant-sk252d-skidsteer-375u-bj-2020",
-      "price": 15000.0,
-      "found_at": "2026-12-10T08:35:45.211017+00:00"
-    },
-    {
-      "id": "sherpa:61bc808bb3f66a4c0f5d81d0",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "skidmate SM-480X mini skidsteer skidster bobcat giant Sherpa",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2460491156-skidmate-sm-480x-mini-skidsteer-skidster-bobcat-giant-sherpa",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:35:45.211005+00:00"
-    },
-    {
-      "id": "sherpa:77ba382f20bbc7975c9d9fb7",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidmate SM-480X skidster skidsteer giant sherpa",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-tractoren/m2460492078-skidmate-sm-480x-skidster-skidsteer-giant-sherpa",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:35:45.210997+00:00"
-    },
-    {
-      "id": "sherpa:8761a880317f54514e49f665",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "skidsteer Derette DRT380W + 7 aanbouwdelen",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2463108984-skidsteer-derette-drt380w-7-aanbouwdelen",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:35:45.210989+00:00"
-    },
-    {
-      "id": "sherpa:c15599478e7f554a5d4492b3",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "SKIDSTEER MCH TAURUS",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465192843-skidsteer-mch-taurus",
-      "price": 14500.0,
-      "found_at": "2026-12-10T08:35:45.210980+00:00"
-    },
-    {
-      "id": "sherpa:4cdadbde153b5f22ca0a0fa9",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Sunward 2830 Skidsteer / Bobcat",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458189760-sunward-2830-skidsteer-bobcat",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:45.210964+00:00"
-    },
-    {
-      "id": "sherpa:4f08a00374a28ab882cacd5f",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Caterpillar track loader 249D 259D schranklader skidsteer",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470727571-caterpillar-track-loader-249d-259d-schranklader-skidsteer",
-      "price": 28500.0,
-      "found_at": "2026-12-10T08:35:45.210953+00:00"
-    },
-    {
-      "id": "sherpa:7d9efde20639e9e144382dad",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "WorkyQuad SSQ15D Skidsteer",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470800293-workyquad-ssq15d-skidsteer",
-      "price": 8950.0,
-      "found_at": "2026-12-10T08:35:45.210943+00:00"
-    },
-    {
-      "id": "sherpa:dda1bdba8e12a9d7f04d8e91",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant GS850 T skidsteer lader NIEUW",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471775042-giant-gs850-t-skidsteer-lader-nieuw",
-      "price": 19950.0,
-      "found_at": "2026-12-10T08:35:45.210919+00:00"
-    },
-    {
-      "id": "sherpa:a76ee9af95e30ce254721c83",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Ironcub Skidsteer Nieuw",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472797829-ironcub-skidsteer-nieuw",
-      "price": 5000.0,
-      "found_at": "2026-12-10T08:35:45.210889+00:00"
-    },
-    {
-      "id": "sherpa:3b4199749e775ad0641dff98",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE Skidsteer 23pk benzine MET bak en palletvorken PROMO!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458902887-nieuwe-skidsteer-23pk-benzine-met-bak-en-palletvorken-promo",
-      "price": 5999.0,
-      "found_at": "2026-12-10T08:35:45.210829+00:00"
-    },
-    {
-      "id": "sherpa:ab02d882d5ac2daffa89930c",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440800113-skidster",
-      "price": 5000.0,
-      "found_at": "2026-12-10T08:35:44.612724+00:00"
-    },
-    {
-      "id": "sherpa:50c2897a754493b3803da03e",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "loader schranklader shovel skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2441698166-loader-schranklader-shovel-skidster",
-      "price": 2950.0,
-      "found_at": "2026-12-10T08:35:44.612716+00:00"
-    },
-    {
-      "id": "sherpa:9b703fb55c444ac13c2534ef",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Bobcat S70 ( Bj 2016 ) Schranklader / Kubota / Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2451726120-bobcat-s70-bj-2016-schranklader-kubota-skidster",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:44.612707+00:00"
-    },
-    {
-      "id": "sherpa:37a27c6c0702eb4a87ed5e2f",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE CMH skidster schranklader minishovel! PROMO!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2101001993-nieuwe-cmh-skidster-schranklader-minishovel-promo",
-      "price": 5999.0,
-      "found_at": "2026-12-10T08:35:44.612678+00:00"
-    },
-    {
-      "id": "sherpa:4554a383ce203dfa56d4cf84",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE skidster shovel miniloader diesel! PROMO",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465857324-nieuwe-skidster-shovel-miniloader-diesel-promo",
-      "price": 3799.0,
-      "found_at": "2026-12-10T08:35:44.612665+00:00"
-    },
-    {
-      "id": "sherpa:52db80726ea7935afab8b00c",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant skidster 251d | 400 uur",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787026-giant-skidster-251d-400-uur",
-      "price": 14000.0,
-      "found_at": "2026-12-10T08:35:44.612656+00:00"
-    },
-    {
-      "id": "sherpa:ae01d00a20087ff6417973c0",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Sherpa 100 | diesel",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787768-sherpa-100-diesel",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:35:44.612641+00:00"
-    },
-    {
-      "id": "sherpa:aeb0d4cd837ba9a11e50c18b",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Mestklem 90 Cm breed degelijk gebouwd.",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2450177461-mestklem-90-cm-breed-degelijk-gebouwd",
-      "price": 1499.0,
-      "found_at": "2026-12-10T08:35:44.612625+00:00"
-    },
-    {
-      "id": "sherpa:e06a99737c8e60ffaed7c34d",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant SK252D Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472415464-giant-sk252d-skidster",
-      "price": 15500.0,
-      "found_at": "2026-12-10T08:35:44.612615+00:00"
-    },
-    {
-      "id": "sherpa:70d4a6482d6addc0a1004ba2",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Boxer 532DX skidster/minishovel/shovel (bj 2008)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474422569-boxer-532dx-skidster-minishovel-shovel-bj-2008",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:35:44.612580+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3986fdd3d93c45e75bb583fb",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Zoomlion ZE55 GU KUBOTA ENGINE - CE CERTIFIED",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212111-zoomlion-ze55-gu-kubota-engine-ce-certified",
-      "price": 39450.0,
-      "found_at": "2026-12-10T08:35:43.690473+00:00"
-    },
-    {
-      "id": "kubota-minigraver:832c2d2c1082ebc28ba57aff",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson ET16",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212125-wacker-neuson-et16",
-      "price": 19950.0,
-      "found_at": "2026-12-10T08:35:43.690459+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3fa7e8f693a224775eb2d70",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson ET16",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212136-wacker-neuson-et16",
-      "price": 18450.0,
-      "found_at": "2026-12-10T08:35:43.690446+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9bd7fb50e5e9131774d8a4e5",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Zoomlion ZE18 GU KUBOTA ENGINE - CE CERTIFIED",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212146-zoomlion-ze18-gu-kubota-engine-ce-certified",
-      "price": 15450.0,
-      "found_at": "2026-12-10T08:35:43.690432+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d23bec0efaaef8760a355d92",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Caterpillar Cat 301.4C Minigraver MARGE (bj 2011)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475263273-caterpillar-cat-301-4c-minigraver-marge-bj-2011",
-      "price": 12250.0,
-      "found_at": "2026-12-10T08:35:43.690418+00:00"
-    },
-    {
-      "id": "kubota-minigraver:dc4043996b14a151c9525e61",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Takeuchi tb217r",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474254077-minigraver-takeuchi-tb217r",
-      "price": 19500.0,
-      "found_at": "2026-12-10T08:35:43.690404+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d8ac32ce60034ae19b8f1cd3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "NIEUWE minigraver 800kg 70cm breedt! KNALPRIJS!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2373444225-nieuwe-minigraver-800kg-70cm-breedt-knalprijs",
-      "price": 3199.0,
-      "found_at": "2026-12-10T08:35:43.690370+00:00"
-    },
-    {
-      "id": "kubota-minigraver:71abc5786c292311d50c50b6",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "komatsu pc 03 minigraver. 800kg 80 cm breed.",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475404015-komatsu-pc-03-minigraver-800kg-80-cm-breed",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:43.690355+00:00"
-    },
-    {
-      "id": "kubota-minigraver:41e8bf24bcffcaea08375ade",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "3x 1200kg Minigraver bobcat e10z takeuchi 210 deurgatkraan",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475463719-3x-1200kg-minigraver-bobcat-e10z-takeuchi-210-deurgatkraan",
-      "price": 9750.0,
-      "found_at": "2026-12-10T08:35:43.690340+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3a4cc06291357b4f7a5003cf",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "!gezocht!Bobcat.minigraver.schranklader.kniklader",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475488738-gezocht-bobcat-minigraver-schranklader-kniklader",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:43.690330+00:00"
-    },
-    {
-      "id": "kubota-minigraver:5b1a7450b27ed9137b2b932f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R15 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447916552-rippa-r15-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:35:43.690315+00:00"
-    },
-    {
-      "id": "kubota-minigraver:e104d41983dc105d0f8dd50b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R13 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447915011-rippa-r13-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 10990.0,
-      "found_at": "2026-12-10T08:35:43.690301+00:00"
-    },
-    {
-      "id": "kubota-minigraver:192b1859c666bb400d8b70c9",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R22 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447918413-rippa-r22-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 19995.0,
-      "found_at": "2026-12-10T08:35:43.690287+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3a95e48a603f90dd384819d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "RIPPA MINIGRAVER KUBOTA 1 ton met vele opties",
-      "url": "https://www.2dehands.be/v/diensten-en-vakmensen/verhuur-gereedschap-en-machines/m2423956855-rippa-minigraver-kubota-1-ton-met-vele-opties",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:35:43.690272+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c7aa2d1f0d449454829069e9",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R32 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447919948-rippa-r32-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 24400.0,
-      "found_at": "2026-12-10T08:35:43.690257+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2a00652911aa1626484a0347",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R06 MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447912130-rippa-r06-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 5495.0,
-      "found_at": "2026-12-10T08:35:43.690243+00:00"
-    },
-    {
-      "id": "kubota-minigraver:88619022360a5813b0f4dd74",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E20Z Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2396695435-bobcat-e20z-minigraver",
-      "price": 15750.0,
-      "found_at": "2026-12-10T08:35:43.690227+00:00"
-    },
-    {
-      "id": "kubota-minigraver:e36bfdd5d9d39d35a9e69909",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "JCB 8018 2014/2500uren/uitschuifbare rupsen/3bakken inclu",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465191294-jcb-8018-2014-2500uren-uitschuifbare-rupsen-3bakken-inclu",
-      "price": 12000.0,
-      "found_at": "2026-12-10T08:35:43.690213+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c8ae8fe082935413fa685820",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 minigraver",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2474978528-kubota-u10-3-minigraver",
-      "price": 8800.0,
-      "found_at": "2026-12-10T08:35:43.690199+00:00"
-    },
-    {
-      "id": "kubota-minigraver:22cec5314fba046dc0bafc18",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Takeuchi TB250-2 minigraver (opbouw met Rototilt mogelijk)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420987683-takeuchi-tb250-2-minigraver-opbouw-met-rototilt-mogelijk",
-      "price": 49950.0,
-      "found_at": "2026-12-10T08:35:43.690178+00:00"
-    },
-    {
-      "id": "kubota-minigraver:bf8802f43c197844498aeb3b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Heftrucks",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474939717-veiling-heftrucks",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:35:43.690162+00:00"
-    },
-    {
-      "id": "kubota-minigraver:5ede23740a10c7eb7001701b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Heftrucks en Stapelaars",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474943916-veiling-heftrucks-en-stapelaars",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:35:43.690145+00:00"
-    },
-    {
-      "id": "kubota-minigraver:bd90bcd49e271c627b8021d0",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Minigravers",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474948447-veiling-minigravers",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:35:43.690121+00:00"
-    },
-    {
-      "id": "kubota-minigraver:71be8e69236f363943504a24",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Takeuchi TB217R minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473831324-takeuchi-tb217r-minigraver",
-      "price": 19750.0,
-      "found_at": "2026-12-10T08:35:43.690081+00:00"
-    },
-    {
-      "id": "kubota-minigraver:18f19792ca90f97557cfbb4a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "mini-pelle Komatsu PC09 de 2020",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453933703-mini-pelle-komatsu-pc09-de-2020",
-      "price": 8000.0,
-      "found_at": "2026-12-10T08:35:42.784721+00:00"
-    },
-    {
-      "id": "kubota-minigraver:60f0eef90ff7bd38f0b026e7",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Komatsu pc09 met breekhamer (1 ton)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2467988863-komatsu-pc09-met-breekhamer-1-ton",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:35:42.784679+00:00"
-    },
-    {
-      "id": "kubota-minigraver:7c17e41ca5e16e86275de9eb",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Cat 300.9D Caterpillar 300 9 D bagger minigraver, mini pelle",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/schaafmachines/m2456332154-cat-300-9d-caterpillar-300-9-d-bagger-minigraver-mini-pelle",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:35:41.550663+00:00"
-    },
-    {
-      "id": "kubota-minigraver:b6708d54bfadbc26ef96e31d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson 803 minigraver met snelwissel en 3 bakken",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2343535246-wacker-neuson-803-minigraver-met-snelwissel-en-3-bakken",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:40.789774+00:00"
-    },
-    {
-      "id": "kubota-minigraver:82e39b20d25d4f66762f6357",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver wacker neuson 803 / 132 bedrijfsuren / 2021",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470175574-minigraver-wacker-neuson-803-132-bedrijfsuren-2021",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:40.789762+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9ea299fcdb60e8768806c17d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "minigraver Wacker Neuson 803",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2461108011-minigraver-wacker-neuson-803",
-      "price": 6950.0,
-      "found_at": "2026-12-10T08:35:40.789748+00:00"
-    },
-    {
-      "id": "kubota-minigraver:1a360dde7716b001da9343c3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "minigraver Wacker Neuson 803 (2.045h)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420573176-minigraver-wacker-neuson-803-2-045h",
-      "price": 6950.0,
-      "found_at": "2026-12-10T08:35:40.789718+00:00"
-    },
-    {
-      "id": "kubota-minigraver:70fc81267757747bdef64dda",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Hitachi zx10u minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471762457-hitachi-zx10u-minigraver",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:35:40.210793+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2998d1724bdc3a868e06f077",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 te HUUR",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2397771354-bobcat-e10-te-huur",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:39.965401+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9f239a3ad73efa1cd5a8e847",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat minigraver E10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2427992708-bobcat-minigraver-e10",
-      "price": 15000.0,
-      "found_at": "2026-12-10T08:35:39.965383+00:00"
-    },
-    {
-      "id": "kubota-minigraver:ea7f03dd1ca183e7fb0b0760",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10, minigraver 1000kg",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2433339906-bobcat-e10-minigraver-1000kg",
-      "price": 9500.0,
-      "found_at": "2026-12-10T08:35:39.965371+00:00"
-    },
-    {
-      "id": "kubota-minigraver:4357d4453b67c7924bc775a5",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440760201-bobcat-e10",
-      "price": 13000.0,
-      "found_at": "2026-12-10T08:35:39.965360+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c4af7b8ebfaf1bef3b01d9f4",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10z Graafmachine 2023",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2442486064-bobcat-e10z-graafmachine-2023",
-      "price": 14350.0,
-      "found_at": "2026-12-10T08:35:39.965349+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3b470afcac5949a69ce83da4",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462835735-bobcat-e10",
-      "price": 11000.0,
-      "found_at": "2026-12-10T08:35:39.965338+00:00"
-    },
-    {
-      "id": "kubota-minigraver:94f077975ef1b3c173d2df70",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver 2026 50 uur DEMO",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463987951-bobcat-e10-z-minigraver-2026-50-uur-demo",
-      "price": 18950.0,
-      "found_at": "2026-12-10T08:35:39.965326+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3f067183dcbb06c754288a9f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Bobcat E10 ( Bj 2022 ) Minikraan / Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2464746329-minigraver-bobcat-e10-bj-2022-minikraan-graafmachine",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:39.965314+00:00"
-    },
-    {
-      "id": "kubota-minigraver:191f8ed3eb5f6fe32dee3a20",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rupsen Bobcat gebruikt",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-onderdelen/m2470551049-rupsen-bobcat-gebruikt",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:39.965303+00:00"
-    },
-    {
-      "id": "kubota-minigraver:86b1954a01cb72b8e3384e42",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10z Minigraver Minikraan 1700u Takeuchi Kubota",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471131167-bobcat-e10z-minigraver-minikraan-1700u-takeuchi-kubota",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:35:39.965292+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d7f8804d701c11f123704a7b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver NIEUW SLOOP / SORTEER functie hydrau",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472524292-bobcat-e10-z-minigraver-nieuw-sloop-sorteer-functie-hydrau",
-      "price": 22095.0,
-      "found_at": "2026-12-10T08:35:39.965281+00:00"
-    },
-    {
-      "id": "kubota-minigraver:eb854dacad16cc5797356e80",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver 2026 - 120 uur €290 LEASE",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472794542-bobcat-e10-z-minigraver-2026-120-uur-290-lease",
-      "price": 18500.0,
-      "found_at": "2026-12-10T08:35:39.965267+00:00"
-    },
-    {
-      "id": "kubota-minigraver:77fa1f67c19de2f44639a19c",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E 10z | NEW | CW05 snelwissel | E10 (bj 2025)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474399319-bobcat-e-10z-new-cw05-snelwissel-e10-bj-2025",
-      "price": 18995.0,
-      "found_at": "2026-12-10T08:35:39.965245+00:00"
-    },
-    {
-      "id": "kubota-minigraver:acd825633686ffbf6019068e",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E 10z | NEW | CW05 hydraulisch | E10 (bj 2025)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474453967-bobcat-e-10z-new-cw05-hydraulisch-e10-bj-2025",
-      "price": 20500.0,
-      "found_at": "2026-12-10T08:35:39.965230+00:00"
-    },
-    {
-      "id": "kubota-minigraver:b4b439a467e8cb8524239c46",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 minigravers van 2009, 2019 en 2020 in prima staat",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2474581734-bobcat-e10-minigravers-van-2009-2019-en-2020-in-prima-staat",
-      "price": 7750.0,
-      "found_at": "2026-12-10T08:35:39.965214+00:00"
-    },
-    {
-      "id": "kubota-minigraver:1ab8ab4ce3039f02ddcc2d6c",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10 minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474739151-bobcat-e10-minigraver",
-      "price": 8500.0,
-      "found_at": "2026-12-10T08:35:39.965183+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f8782007d094c9c6bf9bc683",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location Minipelle 1T",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2402809097-location-minipelle-1t",
-      "price": 125.0,
-      "found_at": "2026-12-10T08:35:39.555140+00:00"
-    },
-    {
-      "id": "kubota-minigraver:6a695faa19724ebb0c4be123",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location minipelle 1T",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2362822179-location-minipelle-1t",
-      "price": 125.0,
-      "found_at": "2026-12-10T08:35:39.555107+00:00"
-    },
-    {
-      "id": "kubota-minigraver:180188e5ac743044469e8a0f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Nieuwe YANMAR SCHAEFF TC08 minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2191184382-nieuwe-yanmar-schaeff-tc08-minigraver",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:35:39.361216+00:00"
-    },
-    {
-      "id": "kubota-minigraver:0b4a767ea3f1c2b180045a63",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Opkapper Gezocht gevraagd minigraver  opknapper",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2459331761-opkapper-gezocht-gevraagd-minigraver-opknapper",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:38.718579+00:00"
-    },
-    {
-      "id": "kubota-minigraver:6a46a1f1f693f7cbc74cc3f3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (1)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2462008875-yanmar-sv08-2016-minigraver-2-graafbakken-1",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:35:38.434458+00:00"
-    },
-    {
-      "id": "kubota-minigraver:05d2dffbe771e73337665f31",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (2)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462009458-yanmar-sv08-2016-minigraver-2-graafbakken-2",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:35:38.434449+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3a6fadc8c437ecb863ba2b3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08-1A Minigraver / Graafmachine / Minikraan",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473875581-yanmar-sv08-1a-minigraver-graafmachine-minikraan",
-      "price": 7250.0,
-      "found_at": "2026-12-10T08:35:38.434428+00:00"
-    },
-    {
-      "id": "kubota-minigraver:225d1eabb0722d4cfb39f39f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "MINI PELLE YANMAR SV08_1C",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463232460-mini-pelle-yanmar-sv08-1c",
-      "price": 11500.0,
-      "found_at": "2026-12-10T08:35:38.434399+00:00"
-    },
-    {
-      "id": "kubota-minigraver:03512eecb08225f9fd413d8f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota K008-3 (2018) Minigraver 2 graafbakken",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2462011430-kubota-k008-3-2018-minigraver-2-graafbakken",
-      "price": 8450.0,
-      "found_at": "2026-12-10T08:35:37.901605+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f423409de97a12fd0383344a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U-10-5 / U10 - 5 graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2408566173-kubota-u-10-5-u10-5-graafmachine",
-      "price": 15950.0,
-      "found_at": "2026-12-10T08:35:37.473280+00:00"
-    },
-    {
-      "id": "kubota-minigraver:fe30f0e9b869eea732493908",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location mini pelle kubota u10 - 3 godets",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/overige-doe-het-zelf-en-bouw/m2408725274-location-mini-pelle-kubota-u10-3-godets",
-      "price": 145.0,
-      "found_at": "2026-12-10T08:35:37.473265+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2cd0ef350256f1ef0618b90d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver compleet met oprijwagen",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2444456443-minigraver-compleet-met-oprijwagen",
-      "price": 17250.0,
-      "found_at": "2026-12-10T08:35:37.473255+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f0b5f762bac8537fe040e732",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota u10 Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2446087015-kubota-u10-minigraver",
-      "price": 6800.0,
-      "found_at": "2026-12-10T08:35:37.473240+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2368758229f0ab9abbaefb06",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location Mini Pelle Kubota U10-3 1150kg",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2449687225-location-mini-pelle-kubota-u10-3-1150kg",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:37.473229+00:00"
-    },
-    {
-      "id": "kubota-minigraver:83098ea81c8add1e0b32a02d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Servo Minigraver Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453884353-kubota-u10-3-servo-minigraver-graafmachine",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:35:37.473219+00:00"
-    },
-    {
-      "id": "kubota-minigraver:17e56396f9d4cb5093202923",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Minigraver – 471 Uur",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2454705364-kubota-u10-3-minigraver-471-uur",
-      "price": 14500.0,
-      "found_at": "2026-12-10T08:35:37.473209+00:00"
-    },
-    {
-      "id": "kubota-minigraver:66d9b9d1194914e9930a5a3e",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Kubota U10-3 / Minikraan / Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2458044064-minigraver-kubota-u10-3-minikraan-graafmachine",
-      "price": 0,
-      "found_at": "2026-12-10T08:35:37.473182+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9d2e904dd0d87e1c6f8e58d8",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota u10-3 minigraver/graafmachine ergo bediening",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465942402-kubota-u10-3-minigraver-graafmachine-ergo-bediening",
-      "price": 11250.0,
-      "found_at": "2026-12-10T08:35:37.473172+00:00"
-    },
-    {
-      "id": "kubota-minigraver:02cfe7eaf6986feaad2ac10a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2466177341-kubota-u10-3-minigraver",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:35:37.473162+00:00"
-    },
-    {
-      "id": "kubota-minigraver:8a7d6e59eb986b250b37548a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 2019",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2475158363-kubota-u10-3-2019",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:35:37.473131+00:00"
     },
     {
       "id": "hope:094c613a9cec93994ff32ac4",
