@@ -134,7 +134,7 @@
     {
       "id": "ifor",
       "name": "ifor",
-      "enabled": true,
+      "enabled": false,
       "terms": [
         "ifor",
         "dieplader",
