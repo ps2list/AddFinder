@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T08:16:05.505751+00:00",
+  "updated_at": "2026-12-10T08:21:03.998421+00:00",
   "items": [
+    {
+      "id": "hope:094c613a9cec93994ff32ac4",
+      "profile_id": "hope",
+      "profile_name": "Hope",
+      "title": "Hope Gr4",
+      "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsonderdelen/m2475491692-hope-gr4",
+      "price": 0,
+      "found_at": "2026-12-10T08:21:02.012485+00:00"
+    },
     {
       "id": "hope:fbe124a2dded031c9ad086db",
       "profile_id": "hope",
@@ -8,7 +17,7 @@
       "title": "Freins Hope",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsaccessoires-overige-fietsaccessoires/m2453547576-freins-hope",
       "price": 199.0,
-      "found_at": "2026-12-10T08:16:03.409720+00:00"
+      "found_at": "2026-12-10T08:21:01.703440+00:00"
     },
     {
       "id": "hope:97b7c70064d10355113b7ecc",
@@ -17,7 +26,7 @@
       "title": "Yt tues core 4 2023",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-crossfietsen-en-bmx/m2457343429-yt-tues-core-4-2023",
       "price": 3500.0,
-      "found_at": "2026-12-10T08:16:03.409710+00:00"
+      "found_at": "2026-12-10T08:21:01.703432+00:00"
     },
     {
       "id": "hope:fac7bc1416c8aae69acd7707",
@@ -26,7 +35,7 @@
       "title": "Commencal furious-FRS",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2459556512-commencal-furious-frs",
       "price": 2499.0,
-      "found_at": "2026-12-10T08:16:03.409700+00:00"
+      "found_at": "2026-12-10T08:21:01.703424+00:00"
     },
     {
       "id": "hope:69cfe0ff580cab3c388a258b",
@@ -35,7 +44,7 @@
       "title": "Trek Fuel exe 9.8 AXS Large 2023",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2466415738-trek-fuel-exe-9-8-axs-large-2023",
       "price": 2400.0,
-      "found_at": "2026-12-10T08:16:03.409680+00:00"
+      "found_at": "2026-12-10T08:21:01.703412+00:00"
     },
     {
       "id": "hope:67ff6c1e94a330de5ad3d229",
@@ -44,835 +53,7 @@
       "title": "Hope v4 rem klauwen mtb",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2475097907-hope-v4-rem-klauwen-mtb",
       "price": 4000,
-      "found_at": "2026-12-10T08:16:03.409651+00:00"
-    },
-    {
-      "id": "playstation-5:91424f18719a380b56d9108f",
-      "profile_id": "playstation-5",
-      "profile_name": "PlayStation 5",
-      "title": "PS5 PRO gezocht aan correcte prijs",
-      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-5/m2475427794-ps5-pro-gezocht-aan-correcte-prijs",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:51.365325+00:00"
-    },
-    {
-      "id": "sherpa:febe98c95d3e98ca403a4cee",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidsteer mini backhoe",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2387151408-skidsteer-mini-backhoe",
-      "price": 1900.0,
-      "found_at": "2026-12-10T08:15:46.888820+00:00"
-    },
-    {
-      "id": "sherpa:1a504840a72e8047d07499c7",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Verlaagde zeefmachine DB-40LL voor te beladen met KNIKMOPS",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2401582788-verlaagde-zeefmachine-db-40ll-voor-te-beladen-met-knikmops",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:46.888801+00:00"
-    },
-    {
-      "id": "sherpa:98120bbbf90d04e16d7094df",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant SK252D Skidsteer +- 375u bj 2020",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2449388560-giant-sk252d-skidsteer-375u-bj-2020",
-      "price": 15000.0,
-      "found_at": "2026-12-10T08:15:46.888784+00:00"
-    },
-    {
-      "id": "sherpa:61bc808bb3f66a4c0f5d81d0",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "skidmate SM-480X mini skidsteer skidster bobcat giant Sherpa",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2460491156-skidmate-sm-480x-mini-skidsteer-skidster-bobcat-giant-sherpa",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:15:46.888771+00:00"
-    },
-    {
-      "id": "sherpa:77ba382f20bbc7975c9d9fb7",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidmate SM-480X skidster skidsteer giant sherpa",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-tractoren/m2460492078-skidmate-sm-480x-skidster-skidsteer-giant-sherpa",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:15:46.888763+00:00"
-    },
-    {
-      "id": "sherpa:8761a880317f54514e49f665",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "skidsteer Derette DRT380W + 7 aanbouwdelen",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2463108984-skidsteer-derette-drt380w-7-aanbouwdelen",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:15:46.888755+00:00"
-    },
-    {
-      "id": "sherpa:c15599478e7f554a5d4492b3",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "SKIDSTEER MCH TAURUS",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465192843-skidsteer-mch-taurus",
-      "price": 14500.0,
-      "found_at": "2026-12-10T08:15:46.888745+00:00"
-    },
-    {
-      "id": "sherpa:4cdadbde153b5f22ca0a0fa9",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Sunward 2830 Skidsteer / Bobcat",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458189760-sunward-2830-skidsteer-bobcat",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:46.888728+00:00"
-    },
-    {
-      "id": "sherpa:4f08a00374a28ab882cacd5f",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Caterpillar track loader 249D 259D schranklader skidsteer",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470727571-caterpillar-track-loader-249d-259d-schranklader-skidsteer",
-      "price": 28500.0,
-      "found_at": "2026-12-10T08:15:46.888717+00:00"
-    },
-    {
-      "id": "sherpa:7d9efde20639e9e144382dad",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "WorkyQuad SSQ15D Skidsteer",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470800293-workyquad-ssq15d-skidsteer",
-      "price": 8950.0,
-      "found_at": "2026-12-10T08:15:46.888707+00:00"
-    },
-    {
-      "id": "sherpa:dda1bdba8e12a9d7f04d8e91",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant GS850 T skidsteer lader NIEUW",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471775042-giant-gs850-t-skidsteer-lader-nieuw",
-      "price": 19950.0,
-      "found_at": "2026-12-10T08:15:46.888696+00:00"
-    },
-    {
-      "id": "sherpa:a76ee9af95e30ce254721c83",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Ironcub Skidsteer Nieuw",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472797829-ironcub-skidsteer-nieuw",
-      "price": 5000.0,
-      "found_at": "2026-12-10T08:15:46.888676+00:00"
-    },
-    {
-      "id": "sherpa:3b4199749e775ad0641dff98",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE Skidsteer 23pk benzine MET bak en palletvorken PROMO!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458902887-nieuwe-skidsteer-23pk-benzine-met-bak-en-palletvorken-promo",
-      "price": 5999.0,
-      "found_at": "2026-12-10T08:15:46.888647+00:00"
-    },
-    {
-      "id": "sherpa:ab02d882d5ac2daffa89930c",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440800113-skidster",
-      "price": 5000.0,
-      "found_at": "2026-12-10T08:15:46.481579+00:00"
-    },
-    {
-      "id": "sherpa:50c2897a754493b3803da03e",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "loader schranklader shovel skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2441698166-loader-schranklader-shovel-skidster",
-      "price": 2950.0,
-      "found_at": "2026-12-10T08:15:46.481571+00:00"
-    },
-    {
-      "id": "sherpa:9b703fb55c444ac13c2534ef",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Bobcat S70 ( Bj 2016 ) Schranklader / Kubota / Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2451726120-bobcat-s70-bj-2016-schranklader-kubota-skidster",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:46.481562+00:00"
-    },
-    {
-      "id": "sherpa:37a27c6c0702eb4a87ed5e2f",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE CMH skidster schranklader minishovel! PROMO!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2101001993-nieuwe-cmh-skidster-schranklader-minishovel-promo",
-      "price": 5999.0,
-      "found_at": "2026-12-10T08:15:46.481531+00:00"
-    },
-    {
-      "id": "sherpa:4554a383ce203dfa56d4cf84",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "NIEUWE skidster shovel miniloader diesel! PROMO",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465857324-nieuwe-skidster-shovel-miniloader-diesel-promo",
-      "price": 3799.0,
-      "found_at": "2026-12-10T08:15:46.481518+00:00"
-    },
-    {
-      "id": "sherpa:52db80726ea7935afab8b00c",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant skidster 251d | 400 uur",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787026-giant-skidster-251d-400-uur",
-      "price": 14000.0,
-      "found_at": "2026-12-10T08:15:46.481509+00:00"
-    },
-    {
-      "id": "sherpa:ae01d00a20087ff6417973c0",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Sherpa 100 | diesel",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787768-sherpa-100-diesel",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:15:46.481497+00:00"
-    },
-    {
-      "id": "sherpa:aeb0d4cd837ba9a11e50c18b",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Mestklem 90 Cm breed degelijk gebouwd.",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2450177461-mestklem-90-cm-breed-degelijk-gebouwd",
-      "price": 1499.0,
-      "found_at": "2026-12-10T08:15:46.481481+00:00"
-    },
-    {
-      "id": "sherpa:e06a99737c8e60ffaed7c34d",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Giant SK252D Skidster",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472415464-giant-sk252d-skidster",
-      "price": 15500.0,
-      "found_at": "2026-12-10T08:15:46.481470+00:00"
-    },
-    {
-      "id": "sherpa:70d4a6482d6addc0a1004ba2",
-      "profile_id": "sherpa",
-      "profile_name": "Sherpa minilader",
-      "title": "Boxer 532DX skidster/minishovel/shovel (bj 2008)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474422569-boxer-532dx-skidster-minishovel-shovel-bj-2008",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:15:46.481437+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3986fdd3d93c45e75bb583fb",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Zoomlion ZE55 GU KUBOTA ENGINE - CE CERTIFIED",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212111-zoomlion-ze55-gu-kubota-engine-ce-certified",
-      "price": 39450.0,
-      "found_at": "2026-12-10T08:15:43.382763+00:00"
-    },
-    {
-      "id": "kubota-minigraver:832c2d2c1082ebc28ba57aff",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson ET16",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212125-wacker-neuson-et16",
-      "price": 19950.0,
-      "found_at": "2026-12-10T08:15:43.382750+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3fa7e8f693a224775eb2d70",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson ET16",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212136-wacker-neuson-et16",
-      "price": 18450.0,
-      "found_at": "2026-12-10T08:15:43.382737+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9bd7fb50e5e9131774d8a4e5",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Zoomlion ZE18 GU KUBOTA ENGINE - CE CERTIFIED",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212146-zoomlion-ze18-gu-kubota-engine-ce-certified",
-      "price": 15450.0,
-      "found_at": "2026-12-10T08:15:43.382724+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d23bec0efaaef8760a355d92",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Caterpillar Cat 301.4C Minigraver MARGE (bj 2011)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475263273-caterpillar-cat-301-4c-minigraver-marge-bj-2011",
-      "price": 12250.0,
-      "found_at": "2026-12-10T08:15:43.382710+00:00"
-    },
-    {
-      "id": "kubota-minigraver:dc4043996b14a151c9525e61",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Takeuchi tb217r",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474254077-minigraver-takeuchi-tb217r",
-      "price": 19500.0,
-      "found_at": "2026-12-10T08:15:43.382697+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d8ac32ce60034ae19b8f1cd3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "NIEUWE minigraver 800kg 70cm breedt! KNALPRIJS!",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2373444225-nieuwe-minigraver-800kg-70cm-breedt-knalprijs",
-      "price": 3199.0,
-      "found_at": "2026-12-10T08:15:43.382664+00:00"
-    },
-    {
-      "id": "kubota-minigraver:71abc5786c292311d50c50b6",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "komatsu pc 03 minigraver. 800kg 80 cm breed.",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475404015-komatsu-pc-03-minigraver-800kg-80-cm-breed",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:43.382650+00:00"
-    },
-    {
-      "id": "kubota-minigraver:41e8bf24bcffcaea08375ade",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "3x 1200kg Minigraver bobcat e10z takeuchi 210 deurgatkraan",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475463719-3x-1200kg-minigraver-bobcat-e10z-takeuchi-210-deurgatkraan",
-      "price": 9750.0,
-      "found_at": "2026-12-10T08:15:43.382636+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3a4cc06291357b4f7a5003cf",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "!gezocht!Bobcat.minigraver.schranklader.kniklader",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475488738-gezocht-bobcat-minigraver-schranklader-kniklader",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:43.382625+00:00"
-    },
-    {
-      "id": "kubota-minigraver:5b1a7450b27ed9137b2b932f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R15 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447916552-rippa-r15-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:15:43.382610+00:00"
-    },
-    {
-      "id": "kubota-minigraver:e104d41983dc105d0f8dd50b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R13 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447915011-rippa-r13-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 10990.0,
-      "found_at": "2026-12-10T08:15:43.382582+00:00"
-    },
-    {
-      "id": "kubota-minigraver:192b1859c666bb400d8b70c9",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R22 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447918413-rippa-r22-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 19995.0,
-      "found_at": "2026-12-10T08:15:43.382569+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3a95e48a603f90dd384819d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "RIPPA MINIGRAVER KUBOTA 1 ton met vele opties",
-      "url": "https://www.2dehands.be/v/diensten-en-vakmensen/verhuur-gereedschap-en-machines/m2423956855-rippa-minigraver-kubota-1-ton-met-vele-opties",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:15:43.382555+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c7aa2d1f0d449454829069e9",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R32 PRO MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447919948-rippa-r32-pro-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 24400.0,
-      "found_at": "2026-12-10T08:15:43.382540+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2a00652911aa1626484a0347",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rippa R06 MINIGRAVER met KUBOTA motor en vele opties",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447912130-rippa-r06-minigraver-met-kubota-motor-en-vele-opties",
-      "price": 5495.0,
-      "found_at": "2026-12-10T08:15:43.382526+00:00"
-    },
-    {
-      "id": "kubota-minigraver:88619022360a5813b0f4dd74",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E20Z Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2396695435-bobcat-e20z-minigraver",
-      "price": 15750.0,
-      "found_at": "2026-12-10T08:15:43.382511+00:00"
-    },
-    {
-      "id": "kubota-minigraver:e36bfdd5d9d39d35a9e69909",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "JCB 8018 2014/2500uren/uitschuifbare rupsen/3bakken inclu",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465191294-jcb-8018-2014-2500uren-uitschuifbare-rupsen-3bakken-inclu",
-      "price": 12000.0,
-      "found_at": "2026-12-10T08:15:43.382497+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c8ae8fe082935413fa685820",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 minigraver",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2474978528-kubota-u10-3-minigraver",
-      "price": 8800.0,
-      "found_at": "2026-12-10T08:15:43.382483+00:00"
-    },
-    {
-      "id": "kubota-minigraver:22cec5314fba046dc0bafc18",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Takeuchi TB250-2 minigraver (opbouw met Rototilt mogelijk)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420987683-takeuchi-tb250-2-minigraver-opbouw-met-rototilt-mogelijk",
-      "price": 49950.0,
-      "found_at": "2026-12-10T08:15:43.382463+00:00"
-    },
-    {
-      "id": "kubota-minigraver:bf8802f43c197844498aeb3b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Heftrucks",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474939717-veiling-heftrucks",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:15:43.382448+00:00"
-    },
-    {
-      "id": "kubota-minigraver:5ede23740a10c7eb7001701b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Heftrucks en Stapelaars",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474943916-veiling-heftrucks-en-stapelaars",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:15:43.382432+00:00"
-    },
-    {
-      "id": "kubota-minigraver:bd90bcd49e271c627b8021d0",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Veiling: Minigravers",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474948447-veiling-minigravers",
-      "price": 1000.0,
-      "found_at": "2026-12-10T08:15:43.382410+00:00"
-    },
-    {
-      "id": "kubota-minigraver:71be8e69236f363943504a24",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Takeuchi TB217R minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473831324-takeuchi-tb217r-minigraver",
-      "price": 19750.0,
-      "found_at": "2026-12-10T08:15:43.382370+00:00"
-    },
-    {
-      "id": "kubota-minigraver:18f19792ca90f97557cfbb4a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "mini-pelle Komatsu PC09 de 2020",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453933703-mini-pelle-komatsu-pc09-de-2020",
-      "price": 8000.0,
-      "found_at": "2026-12-10T08:15:42.364382+00:00"
-    },
-    {
-      "id": "kubota-minigraver:60f0eef90ff7bd38f0b026e7",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Komatsu pc09 met breekhamer (1 ton)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2467988863-komatsu-pc09-met-breekhamer-1-ton",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:15:42.364340+00:00"
-    },
-    {
-      "id": "kubota-minigraver:7c17e41ca5e16e86275de9eb",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Cat 300.9D Caterpillar 300 9 D bagger minigraver, mini pelle",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/schaafmachines/m2456332154-cat-300-9d-caterpillar-300-9-d-bagger-minigraver-mini-pelle",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:15:40.738157+00:00"
-    },
-    {
-      "id": "kubota-minigraver:b6708d54bfadbc26ef96e31d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Wacker Neuson 803 minigraver met snelwissel en 3 bakken",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2343535246-wacker-neuson-803-minigraver-met-snelwissel-en-3-bakken",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:40.076921+00:00"
-    },
-    {
-      "id": "kubota-minigraver:82e39b20d25d4f66762f6357",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver wacker neuson 803 / 132 bedrijfsuren / 2021",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470175574-minigraver-wacker-neuson-803-132-bedrijfsuren-2021",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:40.076909+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9ea299fcdb60e8768806c17d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "minigraver Wacker Neuson 803",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2461108011-minigraver-wacker-neuson-803",
-      "price": 6950.0,
-      "found_at": "2026-12-10T08:15:40.076895+00:00"
-    },
-    {
-      "id": "kubota-minigraver:1a360dde7716b001da9343c3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "minigraver Wacker Neuson 803 (2.045h)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420573176-minigraver-wacker-neuson-803-2-045h",
-      "price": 6950.0,
-      "found_at": "2026-12-10T08:15:40.076863+00:00"
-    },
-    {
-      "id": "kubota-minigraver:70fc81267757747bdef64dda",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Hitachi zx10u minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471762457-hitachi-zx10u-minigraver",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:15:38.505196+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2998d1724bdc3a868e06f077",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 te HUUR",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2397771354-bobcat-e10-te-huur",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:38.301986+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9f239a3ad73efa1cd5a8e847",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat minigraver E10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2427992708-bobcat-minigraver-e10",
-      "price": 15000.0,
-      "found_at": "2026-12-10T08:15:38.301973+00:00"
-    },
-    {
-      "id": "kubota-minigraver:ea7f03dd1ca183e7fb0b0760",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10, minigraver 1000kg",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2433339906-bobcat-e10-minigraver-1000kg",
-      "price": 9500.0,
-      "found_at": "2026-12-10T08:15:38.301960+00:00"
-    },
-    {
-      "id": "kubota-minigraver:4357d4453b67c7924bc775a5",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440760201-bobcat-e10",
-      "price": 13000.0,
-      "found_at": "2026-12-10T08:15:38.301946+00:00"
-    },
-    {
-      "id": "kubota-minigraver:c4af7b8ebfaf1bef3b01d9f4",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10z Graafmachine 2023",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2442486064-bobcat-e10z-graafmachine-2023",
-      "price": 14350.0,
-      "found_at": "2026-12-10T08:15:38.301935+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3b470afcac5949a69ce83da4",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462835735-bobcat-e10",
-      "price": 11000.0,
-      "found_at": "2026-12-10T08:15:38.301924+00:00"
-    },
-    {
-      "id": "kubota-minigraver:94f077975ef1b3c173d2df70",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver 2026 50 uur DEMO",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463987951-bobcat-e10-z-minigraver-2026-50-uur-demo",
-      "price": 18950.0,
-      "found_at": "2026-12-10T08:15:38.301912+00:00"
-    },
-    {
-      "id": "kubota-minigraver:3f067183dcbb06c754288a9f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Bobcat E10 ( Bj 2022 ) Minikraan / Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2464746329-minigraver-bobcat-e10-bj-2022-minikraan-graafmachine",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:38.301899+00:00"
-    },
-    {
-      "id": "kubota-minigraver:191f8ed3eb5f6fe32dee3a20",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Rupsen Bobcat gebruikt",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-onderdelen/m2470551049-rupsen-bobcat-gebruikt",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:38.301888+00:00"
-    },
-    {
-      "id": "kubota-minigraver:86b1954a01cb72b8e3384e42",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10z Minigraver Minikraan 1700u Takeuchi Kubota",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471131167-bobcat-e10z-minigraver-minikraan-1700u-takeuchi-kubota",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:15:38.301877+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d7f8804d701c11f123704a7b",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver NIEUW SLOOP / SORTEER functie hydrau",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472524292-bobcat-e10-z-minigraver-nieuw-sloop-sorteer-functie-hydrau",
-      "price": 22095.0,
-      "found_at": "2026-12-10T08:15:38.301865+00:00"
-    },
-    {
-      "id": "kubota-minigraver:eb854dacad16cc5797356e80",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 z minigraver 2026 - 120 uur €290 LEASE",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472794542-bobcat-e10-z-minigraver-2026-120-uur-290-lease",
-      "price": 18500.0,
-      "found_at": "2026-12-10T08:15:38.301851+00:00"
-    },
-    {
-      "id": "kubota-minigraver:77fa1f67c19de2f44639a19c",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E 10z | NEW | CW05 snelwissel | E10 (bj 2025)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474399319-bobcat-e-10z-new-cw05-snelwissel-e10-bj-2025",
-      "price": 18995.0,
-      "found_at": "2026-12-10T08:15:38.301829+00:00"
-    },
-    {
-      "id": "kubota-minigraver:acd825633686ffbf6019068e",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E 10z | NEW | CW05 hydraulisch | E10 (bj 2025)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474453967-bobcat-e-10z-new-cw05-hydraulisch-e10-bj-2025",
-      "price": 20500.0,
-      "found_at": "2026-12-10T08:15:38.301814+00:00"
-    },
-    {
-      "id": "kubota-minigraver:b4b439a467e8cb8524239c46",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat E10 minigravers van 2009, 2019 en 2020 in prima staat",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2474581734-bobcat-e10-minigravers-van-2009-2019-en-2020-in-prima-staat",
-      "price": 7750.0,
-      "found_at": "2026-12-10T08:15:38.301796+00:00"
-    },
-    {
-      "id": "kubota-minigraver:1ab8ab4ce3039f02ddcc2d6c",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Bobcat e10 minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474739151-bobcat-e10-minigraver",
-      "price": 8500.0,
-      "found_at": "2026-12-10T08:15:38.301764+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f8782007d094c9c6bf9bc683",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location Minipelle 1T",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2402809097-location-minipelle-1t",
-      "price": 125.0,
-      "found_at": "2026-12-10T08:15:37.892854+00:00"
-    },
-    {
-      "id": "kubota-minigraver:6a695faa19724ebb0c4be123",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location minipelle 1T",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2362822179-location-minipelle-1t",
-      "price": 125.0,
-      "found_at": "2026-12-10T08:15:37.892820+00:00"
-    },
-    {
-      "id": "kubota-minigraver:180188e5ac743044469e8a0f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Nieuwe YANMAR SCHAEFF TC08 minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2191184382-nieuwe-yanmar-schaeff-tc08-minigraver",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:15:37.439670+00:00"
-    },
-    {
-      "id": "kubota-minigraver:0b4a767ea3f1c2b180045a63",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Opkapper Gezocht gevraagd minigraver  opknapper",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2459331761-opkapper-gezocht-gevraagd-minigraver-opknapper",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:36.962883+00:00"
-    },
-    {
-      "id": "kubota-minigraver:6a46a1f1f693f7cbc74cc3f3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (1)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2462008875-yanmar-sv08-2016-minigraver-2-graafbakken-1",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:15:36.476223+00:00"
-    },
-    {
-      "id": "kubota-minigraver:05d2dffbe771e73337665f31",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (2)",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462009458-yanmar-sv08-2016-minigraver-2-graafbakken-2",
-      "price": 7950.0,
-      "found_at": "2026-12-10T08:15:36.476214+00:00"
-    },
-    {
-      "id": "kubota-minigraver:d3a6fadc8c437ecb863ba2b3",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Yanmar SV08-1A Minigraver / Graafmachine / Minikraan",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473875581-yanmar-sv08-1a-minigraver-graafmachine-minikraan",
-      "price": 7250.0,
-      "found_at": "2026-12-10T08:15:36.476195+00:00"
-    },
-    {
-      "id": "kubota-minigraver:225d1eabb0722d4cfb39f39f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "MINI PELLE YANMAR SV08_1C",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463232460-mini-pelle-yanmar-sv08-1c",
-      "price": 11500.0,
-      "found_at": "2026-12-10T08:15:36.476166+00:00"
-    },
-    {
-      "id": "kubota-minigraver:03512eecb08225f9fd413d8f",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota K008-3 (2018) Minigraver 2 graafbakken",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2462011430-kubota-k008-3-2018-minigraver-2-graafbakken",
-      "price": 8450.0,
-      "found_at": "2026-12-10T08:15:36.162783+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f423409de97a12fd0383344a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U-10-5 / U10 - 5 graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2408566173-kubota-u-10-5-u10-5-graafmachine",
-      "price": 15950.0,
-      "found_at": "2026-12-10T08:15:35.718433+00:00"
-    },
-    {
-      "id": "kubota-minigraver:fe30f0e9b869eea732493908",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location mini pelle kubota u10 - 3 godets",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/overige-doe-het-zelf-en-bouw/m2408725274-location-mini-pelle-kubota-u10-3-godets",
-      "price": 145.0,
-      "found_at": "2026-12-10T08:15:35.718418+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2cd0ef350256f1ef0618b90d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver compleet met oprijwagen",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2444456443-minigraver-compleet-met-oprijwagen",
-      "price": 17250.0,
-      "found_at": "2026-12-10T08:15:35.718406+00:00"
-    },
-    {
-      "id": "kubota-minigraver:f0b5f762bac8537fe040e732",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota u10 Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2446087015-kubota-u10-minigraver",
-      "price": 6800.0,
-      "found_at": "2026-12-10T08:15:35.718391+00:00"
-    },
-    {
-      "id": "kubota-minigraver:2368758229f0ab9abbaefb06",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Location Mini Pelle Kubota U10-3 1150kg",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2449687225-location-mini-pelle-kubota-u10-3-1150kg",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:35.718380+00:00"
-    },
-    {
-      "id": "kubota-minigraver:83098ea81c8add1e0b32a02d",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Servo Minigraver Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453884353-kubota-u10-3-servo-minigraver-graafmachine",
-      "price": 12950.0,
-      "found_at": "2026-12-10T08:15:35.718368+00:00"
-    },
-    {
-      "id": "kubota-minigraver:17e56396f9d4cb5093202923",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Minigraver – 471 Uur",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2454705364-kubota-u10-3-minigraver-471-uur",
-      "price": 14500.0,
-      "found_at": "2026-12-10T08:15:35.718358+00:00"
-    },
-    {
-      "id": "kubota-minigraver:66d9b9d1194914e9930a5a3e",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Minigraver Kubota U10-3 / Minikraan / Graafmachine",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2458044064-minigraver-kubota-u10-3-minikraan-graafmachine",
-      "price": 0,
-      "found_at": "2026-12-10T08:15:35.718330+00:00"
-    },
-    {
-      "id": "kubota-minigraver:9d2e904dd0d87e1c6f8e58d8",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota u10-3 minigraver/graafmachine ergo bediening",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465942402-kubota-u10-3-minigraver-graafmachine-ergo-bediening",
-      "price": 11250.0,
-      "found_at": "2026-12-10T08:15:35.718319+00:00"
-    },
-    {
-      "id": "kubota-minigraver:02cfe7eaf6986feaad2ac10a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 Minigraver",
-      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2466177341-kubota-u10-3-minigraver",
-      "price": 12750.0,
-      "found_at": "2026-12-10T08:15:35.718308+00:00"
-    },
-    {
-      "id": "kubota-minigraver:8a7d6e59eb986b250b37548a",
-      "profile_id": "kubota-minigraver",
-      "profile_name": "Kubota / minigravers",
-      "title": "Kubota U10-3 2019",
-      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2475158363-kubota-u10-3-2019",
-      "price": 10500.0,
-      "found_at": "2026-12-10T08:15:35.718277+00:00"
+      "found_at": "2026-12-10T08:21:01.703387+00:00"
     },
     {
       "id": "hope:47019dfe0a8658f8018b9ef0",
@@ -881,7 +62,7 @@
       "title": "Trek Fuel EX7 Shimano XT",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2380768578-trek-fuel-ex7-shimano-xt",
       "price": 550.0,
-      "found_at": "2026-12-10T08:11:14.238467+00:00"
+      "found_at": "2026-12-10T08:21:01.469688+00:00"
     },
     {
       "id": "hope:c34ced8dff6ba2c02a9694a0",
@@ -890,7 +71,7 @@
       "title": "Konaprocess 165 all",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-crossfietsen-en-bmx/m2443370457-konaprocess-165-all",
       "price": 1900.0,
-      "found_at": "2026-12-10T08:11:14.238441+00:00"
+      "found_at": "2026-12-10T08:21:01.469664+00:00"
     },
     {
       "id": "hope:07878e1506c6553b0c10f001",
@@ -899,7 +80,7 @@
       "title": "Yt capra cf 2023",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-crossfietsen-en-bmx/m2449905767-yt-capra-cf-2023",
       "price": 0,
-      "found_at": "2026-12-10T08:11:14.238430+00:00"
+      "found_at": "2026-12-10T08:21:01.469654+00:00"
     },
     {
       "id": "hope:3981d7bcad21c2cd1c54ed25",
@@ -908,7 +89,7 @@
       "title": "vtt ebike",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/elektrische-fietsen/m2452083375-vtt-ebike",
       "price": 4000.0,
-      "found_at": "2026-12-10T08:11:14.238423+00:00"
+      "found_at": "2026-12-10T08:21:01.469647+00:00"
     },
     {
       "id": "hope:c49cc79e40efa17be90a57bd",
@@ -917,7 +98,7 @@
       "title": "Kona st honzo large",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2448179246-kona-st-honzo-large",
       "price": 1195.0,
-      "found_at": "2026-12-10T08:11:14.238380+00:00"
+      "found_at": "2026-12-10T08:21:01.469604+00:00"
     },
     {
       "id": "hope:16c3dfbe9708aa1f800bf805",
@@ -926,7 +107,7 @@
       "title": "hope tech enduro 29",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsonderdelen/m2472418088-hope-tech-enduro-29",
       "price": 200.0,
-      "found_at": "2026-12-10T08:11:14.238374+00:00"
+      "found_at": "2026-12-10T08:21:01.469598+00:00"
     },
     {
       "id": "hope:7373557c7c6dbc944e9561b3",
@@ -935,7 +116,7 @@
       "title": "Specialized Epic HT - maat L",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-mountainbikes-en-atb/m2474268658-specialized-epic-ht-maat-l",
       "price": 1400.0,
-      "found_at": "2026-12-10T08:11:14.238367+00:00"
+      "found_at": "2026-12-10T08:21:01.469591+00:00"
     },
     {
       "id": "hope:c7b4bd4af5599ad5500b891b",
@@ -944,7 +125,835 @@
       "title": "HOPE TECH3 E4 Durites aviation",
       "url": "https://www.2dehands.be/v/fietsen-en-brommers/fietsonderdelen/m2474645849-hope-tech3-e4-durites-aviation",
       "price": 340.0,
-      "found_at": "2026-12-10T08:11:14.238338+00:00"
+      "found_at": "2026-12-10T08:21:01.469559+00:00"
+    },
+    {
+      "id": "playstation-5:91424f18719a380b56d9108f",
+      "profile_id": "playstation-5",
+      "profile_name": "PlayStation 5",
+      "title": "PS5 PRO gezocht aan correcte prijs",
+      "url": "https://www.2dehands.be/v/games-en-spelcomputers/games-sony-playstation-5/m2475427794-ps5-pro-gezocht-aan-correcte-prijs",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:56.998825+00:00"
+    },
+    {
+      "id": "sherpa:febe98c95d3e98ca403a4cee",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidsteer mini backhoe",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2387151408-skidsteer-mini-backhoe",
+      "price": 1900.0,
+      "found_at": "2026-12-10T08:20:54.410206+00:00"
+    },
+    {
+      "id": "sherpa:1a504840a72e8047d07499c7",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Verlaagde zeefmachine DB-40LL voor te beladen met KNIKMOPS",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2401582788-verlaagde-zeefmachine-db-40ll-voor-te-beladen-met-knikmops",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:54.410191+00:00"
+    },
+    {
+      "id": "sherpa:98120bbbf90d04e16d7094df",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant SK252D Skidsteer +- 375u bj 2020",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2449388560-giant-sk252d-skidsteer-375u-bj-2020",
+      "price": 15000.0,
+      "found_at": "2026-12-10T08:20:54.410179+00:00"
+    },
+    {
+      "id": "sherpa:61bc808bb3f66a4c0f5d81d0",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "skidmate SM-480X mini skidsteer skidster bobcat giant Sherpa",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2460491156-skidmate-sm-480x-mini-skidsteer-skidster-bobcat-giant-sherpa",
+      "price": 12750.0,
+      "found_at": "2026-12-10T08:20:54.410170+00:00"
+    },
+    {
+      "id": "sherpa:77ba382f20bbc7975c9d9fb7",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidmate SM-480X skidster skidsteer giant sherpa",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-tractoren/m2460492078-skidmate-sm-480x-skidster-skidsteer-giant-sherpa",
+      "price": 12750.0,
+      "found_at": "2026-12-10T08:20:54.410163+00:00"
+    },
+    {
+      "id": "sherpa:8761a880317f54514e49f665",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "skidsteer Derette DRT380W + 7 aanbouwdelen",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2463108984-skidsteer-derette-drt380w-7-aanbouwdelen",
+      "price": 10500.0,
+      "found_at": "2026-12-10T08:20:54.410156+00:00"
+    },
+    {
+      "id": "sherpa:c15599478e7f554a5d4492b3",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "SKIDSTEER MCH TAURUS",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465192843-skidsteer-mch-taurus",
+      "price": 14500.0,
+      "found_at": "2026-12-10T08:20:54.410149+00:00"
+    },
+    {
+      "id": "sherpa:4cdadbde153b5f22ca0a0fa9",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Sunward 2830 Skidsteer / Bobcat",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458189760-sunward-2830-skidsteer-bobcat",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:54.410137+00:00"
+    },
+    {
+      "id": "sherpa:4f08a00374a28ab882cacd5f",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Caterpillar track loader 249D 259D schranklader skidsteer",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470727571-caterpillar-track-loader-249d-259d-schranklader-skidsteer",
+      "price": 28500.0,
+      "found_at": "2026-12-10T08:20:54.410129+00:00"
+    },
+    {
+      "id": "sherpa:7d9efde20639e9e144382dad",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "WorkyQuad SSQ15D Skidsteer",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470800293-workyquad-ssq15d-skidsteer",
+      "price": 8950.0,
+      "found_at": "2026-12-10T08:20:54.410122+00:00"
+    },
+    {
+      "id": "sherpa:dda1bdba8e12a9d7f04d8e91",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant GS850 T skidsteer lader NIEUW",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471775042-giant-gs850-t-skidsteer-lader-nieuw",
+      "price": 19950.0,
+      "found_at": "2026-12-10T08:20:54.410114+00:00"
+    },
+    {
+      "id": "sherpa:a76ee9af95e30ce254721c83",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Ironcub Skidsteer Nieuw",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472797829-ironcub-skidsteer-nieuw",
+      "price": 5000.0,
+      "found_at": "2026-12-10T08:20:54.410099+00:00"
+    },
+    {
+      "id": "sherpa:3b4199749e775ad0641dff98",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE Skidsteer 23pk benzine MET bak en palletvorken PROMO!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2458902887-nieuwe-skidsteer-23pk-benzine-met-bak-en-palletvorken-promo",
+      "price": 5999.0,
+      "found_at": "2026-12-10T08:20:54.410076+00:00"
+    },
+    {
+      "id": "sherpa:ab02d882d5ac2daffa89930c",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440800113-skidster",
+      "price": 5000.0,
+      "found_at": "2026-12-10T08:20:54.074705+00:00"
+    },
+    {
+      "id": "sherpa:50c2897a754493b3803da03e",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "loader schranklader shovel skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2441698166-loader-schranklader-shovel-skidster",
+      "price": 2950.0,
+      "found_at": "2026-12-10T08:20:54.074699+00:00"
+    },
+    {
+      "id": "sherpa:9b703fb55c444ac13c2534ef",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Bobcat S70 ( Bj 2016 ) Schranklader / Kubota / Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2451726120-bobcat-s70-bj-2016-schranklader-kubota-skidster",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:54.074691+00:00"
+    },
+    {
+      "id": "sherpa:37a27c6c0702eb4a87ed5e2f",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE CMH skidster schranklader minishovel! PROMO!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2101001993-nieuwe-cmh-skidster-schranklader-minishovel-promo",
+      "price": 5999.0,
+      "found_at": "2026-12-10T08:20:54.074667+00:00"
+    },
+    {
+      "id": "sherpa:4554a383ce203dfa56d4cf84",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "NIEUWE skidster shovel miniloader diesel! PROMO",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465857324-nieuwe-skidster-shovel-miniloader-diesel-promo",
+      "price": 3799.0,
+      "found_at": "2026-12-10T08:20:54.074657+00:00"
+    },
+    {
+      "id": "sherpa:52db80726ea7935afab8b00c",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant skidster 251d | 400 uur",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787026-giant-skidster-251d-400-uur",
+      "price": 14000.0,
+      "found_at": "2026-12-10T08:20:54.074649+00:00"
+    },
+    {
+      "id": "sherpa:ae01d00a20087ff6417973c0",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Sherpa 100 | diesel",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470787768-sherpa-100-diesel",
+      "price": 10500.0,
+      "found_at": "2026-12-10T08:20:54.074641+00:00"
+    },
+    {
+      "id": "sherpa:aeb0d4cd837ba9a11e50c18b",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Mestklem 90 Cm breed degelijk gebouwd.",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2450177461-mestklem-90-cm-breed-degelijk-gebouwd",
+      "price": 1499.0,
+      "found_at": "2026-12-10T08:20:54.074624+00:00"
+    },
+    {
+      "id": "sherpa:e06a99737c8e60ffaed7c34d",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Giant SK252D Skidster",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472415464-giant-sk252d-skidster",
+      "price": 15500.0,
+      "found_at": "2026-12-10T08:20:54.074616+00:00"
+    },
+    {
+      "id": "sherpa:70d4a6482d6addc0a1004ba2",
+      "profile_id": "sherpa",
+      "profile_name": "Sherpa minilader",
+      "title": "Boxer 532DX skidster/minishovel/shovel (bj 2008)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474422569-boxer-532dx-skidster-minishovel-shovel-bj-2008",
+      "price": 7950.0,
+      "found_at": "2026-12-10T08:20:54.074586+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3986fdd3d93c45e75bb583fb",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Zoomlion ZE55 GU KUBOTA ENGINE - CE CERTIFIED",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212111-zoomlion-ze55-gu-kubota-engine-ce-certified",
+      "price": 39450.0,
+      "found_at": "2026-12-10T08:20:53.257042+00:00"
+    },
+    {
+      "id": "kubota-minigraver:832c2d2c1082ebc28ba57aff",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson ET16",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212125-wacker-neuson-et16",
+      "price": 19950.0,
+      "found_at": "2026-12-10T08:20:53.257031+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3fa7e8f693a224775eb2d70",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson ET16",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212136-wacker-neuson-et16",
+      "price": 18450.0,
+      "found_at": "2026-12-10T08:20:53.257021+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9bd7fb50e5e9131774d8a4e5",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Zoomlion ZE18 GU KUBOTA ENGINE - CE CERTIFIED",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475212146-zoomlion-ze18-gu-kubota-engine-ce-certified",
+      "price": 15450.0,
+      "found_at": "2026-12-10T08:20:53.257010+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d23bec0efaaef8760a355d92",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Caterpillar Cat 301.4C Minigraver MARGE (bj 2011)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475263273-caterpillar-cat-301-4c-minigraver-marge-bj-2011",
+      "price": 12250.0,
+      "found_at": "2026-12-10T08:20:53.256999+00:00"
+    },
+    {
+      "id": "kubota-minigraver:dc4043996b14a151c9525e61",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Takeuchi tb217r",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474254077-minigraver-takeuchi-tb217r",
+      "price": 19500.0,
+      "found_at": "2026-12-10T08:20:53.256988+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d8ac32ce60034ae19b8f1cd3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "NIEUWE minigraver 800kg 70cm breedt! KNALPRIJS!",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2373444225-nieuwe-minigraver-800kg-70cm-breedt-knalprijs",
+      "price": 3199.0,
+      "found_at": "2026-12-10T08:20:53.256963+00:00"
+    },
+    {
+      "id": "kubota-minigraver:71abc5786c292311d50c50b6",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "komatsu pc 03 minigraver. 800kg 80 cm breed.",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475404015-komatsu-pc-03-minigraver-800kg-80-cm-breed",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:53.256952+00:00"
+    },
+    {
+      "id": "kubota-minigraver:41e8bf24bcffcaea08375ade",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "3x 1200kg Minigraver bobcat e10z takeuchi 210 deurgatkraan",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475463719-3x-1200kg-minigraver-bobcat-e10z-takeuchi-210-deurgatkraan",
+      "price": 9750.0,
+      "found_at": "2026-12-10T08:20:53.256941+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3a4cc06291357b4f7a5003cf",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "!gezocht!Bobcat.minigraver.schranklader.kniklader",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2475488738-gezocht-bobcat-minigraver-schranklader-kniklader",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:53.256932+00:00"
+    },
+    {
+      "id": "kubota-minigraver:5b1a7450b27ed9137b2b932f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R15 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447916552-rippa-r15-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 10500.0,
+      "found_at": "2026-12-10T08:20:53.256921+00:00"
+    },
+    {
+      "id": "kubota-minigraver:e104d41983dc105d0f8dd50b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R13 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447915011-rippa-r13-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 10990.0,
+      "found_at": "2026-12-10T08:20:53.256911+00:00"
+    },
+    {
+      "id": "kubota-minigraver:192b1859c666bb400d8b70c9",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R22 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447918413-rippa-r22-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 19995.0,
+      "found_at": "2026-12-10T08:20:53.256900+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3a95e48a603f90dd384819d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "RIPPA MINIGRAVER KUBOTA 1 ton met vele opties",
+      "url": "https://www.2dehands.be/v/diensten-en-vakmensen/verhuur-gereedschap-en-machines/m2423956855-rippa-minigraver-kubota-1-ton-met-vele-opties",
+      "price": 7950.0,
+      "found_at": "2026-12-10T08:20:53.256889+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c7aa2d1f0d449454829069e9",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R32 PRO MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447919948-rippa-r32-pro-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 24400.0,
+      "found_at": "2026-12-10T08:20:53.256878+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2a00652911aa1626484a0347",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rippa R06 MINIGRAVER met KUBOTA motor en vele opties",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2447912130-rippa-r06-minigraver-met-kubota-motor-en-vele-opties",
+      "price": 5495.0,
+      "found_at": "2026-12-10T08:20:53.256866+00:00"
+    },
+    {
+      "id": "kubota-minigraver:88619022360a5813b0f4dd74",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E20Z Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2396695435-bobcat-e20z-minigraver",
+      "price": 15750.0,
+      "found_at": "2026-12-10T08:20:53.256855+00:00"
+    },
+    {
+      "id": "kubota-minigraver:e36bfdd5d9d39d35a9e69909",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "JCB 8018 2014/2500uren/uitschuifbare rupsen/3bakken inclu",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465191294-jcb-8018-2014-2500uren-uitschuifbare-rupsen-3bakken-inclu",
+      "price": 12000.0,
+      "found_at": "2026-12-10T08:20:53.256842+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c8ae8fe082935413fa685820",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 minigraver",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2474978528-kubota-u10-3-minigraver",
+      "price": 8800.0,
+      "found_at": "2026-12-10T08:20:53.256830+00:00"
+    },
+    {
+      "id": "kubota-minigraver:22cec5314fba046dc0bafc18",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Takeuchi TB250-2 minigraver (opbouw met Rototilt mogelijk)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420987683-takeuchi-tb250-2-minigraver-opbouw-met-rototilt-mogelijk",
+      "price": 49950.0,
+      "found_at": "2026-12-10T08:20:53.256815+00:00"
+    },
+    {
+      "id": "kubota-minigraver:bf8802f43c197844498aeb3b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Heftrucks",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474939717-veiling-heftrucks",
+      "price": 1000.0,
+      "found_at": "2026-12-10T08:20:53.256804+00:00"
+    },
+    {
+      "id": "kubota-minigraver:5ede23740a10c7eb7001701b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Heftrucks en Stapelaars",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-heftrucks-en-intern-transport/m2474943916-veiling-heftrucks-en-stapelaars",
+      "price": 1000.0,
+      "found_at": "2026-12-10T08:20:53.256791+00:00"
+    },
+    {
+      "id": "kubota-minigraver:bd90bcd49e271c627b8021d0",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Veiling: Minigravers",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474948447-veiling-minigravers",
+      "price": 1000.0,
+      "found_at": "2026-12-10T08:20:53.256774+00:00"
+    },
+    {
+      "id": "kubota-minigraver:71be8e69236f363943504a24",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Takeuchi TB217R minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473831324-takeuchi-tb217r-minigraver",
+      "price": 19750.0,
+      "found_at": "2026-12-10T08:20:53.256737+00:00"
+    },
+    {
+      "id": "kubota-minigraver:18f19792ca90f97557cfbb4a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "mini-pelle Komatsu PC09 de 2020",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453933703-mini-pelle-komatsu-pc09-de-2020",
+      "price": 8000.0,
+      "found_at": "2026-12-10T08:20:52.381213+00:00"
+    },
+    {
+      "id": "kubota-minigraver:60f0eef90ff7bd38f0b026e7",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Komatsu pc09 met breekhamer (1 ton)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2467988863-komatsu-pc09-met-breekhamer-1-ton",
+      "price": 7950.0,
+      "found_at": "2026-12-10T08:20:52.381179+00:00"
+    },
+    {
+      "id": "kubota-minigraver:7c17e41ca5e16e86275de9eb",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Cat 300.9D Caterpillar 300 9 D bagger minigraver, mini pelle",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/schaafmachines/m2456332154-cat-300-9d-caterpillar-300-9-d-bagger-minigraver-mini-pelle",
+      "price": 12750.0,
+      "found_at": "2026-12-10T08:20:50.967661+00:00"
+    },
+    {
+      "id": "kubota-minigraver:b6708d54bfadbc26ef96e31d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Wacker Neuson 803 minigraver met snelwissel en 3 bakken",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2343535246-wacker-neuson-803-minigraver-met-snelwissel-en-3-bakken",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:50.020739+00:00"
+    },
+    {
+      "id": "kubota-minigraver:82e39b20d25d4f66762f6357",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver wacker neuson 803 / 132 bedrijfsuren / 2021",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2470175574-minigraver-wacker-neuson-803-132-bedrijfsuren-2021",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:50.020730+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9ea299fcdb60e8768806c17d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "minigraver Wacker Neuson 803",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2461108011-minigraver-wacker-neuson-803",
+      "price": 6950.0,
+      "found_at": "2026-12-10T08:20:50.020719+00:00"
+    },
+    {
+      "id": "kubota-minigraver:1a360dde7716b001da9343c3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "minigraver Wacker Neuson 803 (2.045h)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2420573176-minigraver-wacker-neuson-803-2-045h",
+      "price": 6950.0,
+      "found_at": "2026-12-10T08:20:50.020694+00:00"
+    },
+    {
+      "id": "kubota-minigraver:70fc81267757747bdef64dda",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Hitachi zx10u minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471762457-hitachi-zx10u-minigraver",
+      "price": 12950.0,
+      "found_at": "2026-12-10T08:20:49.039956+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2998d1724bdc3a868e06f077",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 te HUUR",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2397771354-bobcat-e10-te-huur",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:48.704695+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9f239a3ad73efa1cd5a8e847",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat minigraver E10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2427992708-bobcat-minigraver-e10",
+      "price": 15000.0,
+      "found_at": "2026-12-10T08:20:48.704685+00:00"
+    },
+    {
+      "id": "kubota-minigraver:ea7f03dd1ca183e7fb0b0760",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10, minigraver 1000kg",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2433339906-bobcat-e10-minigraver-1000kg",
+      "price": 9500.0,
+      "found_at": "2026-12-10T08:20:48.704676+00:00"
+    },
+    {
+      "id": "kubota-minigraver:4357d4453b67c7924bc775a5",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2440760201-bobcat-e10",
+      "price": 13000.0,
+      "found_at": "2026-12-10T08:20:48.704665+00:00"
+    },
+    {
+      "id": "kubota-minigraver:c4af7b8ebfaf1bef3b01d9f4",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10z Graafmachine 2023",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2442486064-bobcat-e10z-graafmachine-2023",
+      "price": 14350.0,
+      "found_at": "2026-12-10T08:20:48.704657+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3b470afcac5949a69ce83da4",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462835735-bobcat-e10",
+      "price": 11000.0,
+      "found_at": "2026-12-10T08:20:48.704649+00:00"
+    },
+    {
+      "id": "kubota-minigraver:94f077975ef1b3c173d2df70",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver 2026 50 uur DEMO",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463987951-bobcat-e10-z-minigraver-2026-50-uur-demo",
+      "price": 18950.0,
+      "found_at": "2026-12-10T08:20:48.704640+00:00"
+    },
+    {
+      "id": "kubota-minigraver:3f067183dcbb06c754288a9f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Bobcat E10 ( Bj 2022 ) Minikraan / Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/landbouw-werktuigen/m2464746329-minigraver-bobcat-e10-bj-2022-minikraan-graafmachine",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:48.704630+00:00"
+    },
+    {
+      "id": "kubota-minigraver:191f8ed3eb5f6fe32dee3a20",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Rupsen Bobcat gebruikt",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-onderdelen/m2470551049-rupsen-bobcat-gebruikt",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:48.704621+00:00"
+    },
+    {
+      "id": "kubota-minigraver:86b1954a01cb72b8e3384e42",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10z Minigraver Minikraan 1700u Takeuchi Kubota",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2471131167-bobcat-e10z-minigraver-minikraan-1700u-takeuchi-kubota",
+      "price": 10500.0,
+      "found_at": "2026-12-10T08:20:48.704613+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d7f8804d701c11f123704a7b",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver NIEUW SLOOP / SORTEER functie hydrau",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472524292-bobcat-e10-z-minigraver-nieuw-sloop-sorteer-functie-hydrau",
+      "price": 22095.0,
+      "found_at": "2026-12-10T08:20:48.704604+00:00"
+    },
+    {
+      "id": "kubota-minigraver:eb854dacad16cc5797356e80",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 z minigraver 2026 - 120 uur €290 LEASE",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2472794542-bobcat-e10-z-minigraver-2026-120-uur-290-lease",
+      "price": 18500.0,
+      "found_at": "2026-12-10T08:20:48.704594+00:00"
+    },
+    {
+      "id": "kubota-minigraver:77fa1f67c19de2f44639a19c",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E 10z | NEW | CW05 snelwissel | E10 (bj 2025)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474399319-bobcat-e-10z-new-cw05-snelwissel-e10-bj-2025",
+      "price": 18995.0,
+      "found_at": "2026-12-10T08:20:48.704577+00:00"
+    },
+    {
+      "id": "kubota-minigraver:acd825633686ffbf6019068e",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E 10z | NEW | CW05 hydraulisch | E10 (bj 2025)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474453967-bobcat-e-10z-new-cw05-hydraulisch-e10-bj-2025",
+      "price": 20500.0,
+      "found_at": "2026-12-10T08:20:48.704566+00:00"
+    },
+    {
+      "id": "kubota-minigraver:b4b439a467e8cb8524239c46",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat E10 minigravers van 2009, 2019 en 2020 in prima staat",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2474581734-bobcat-e10-minigravers-van-2009-2019-en-2020-in-prima-staat",
+      "price": 7750.0,
+      "found_at": "2026-12-10T08:20:48.704553+00:00"
+    },
+    {
+      "id": "kubota-minigraver:1ab8ab4ce3039f02ddcc2d6c",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Bobcat e10 minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2474739151-bobcat-e10-minigraver",
+      "price": 8500.0,
+      "found_at": "2026-12-10T08:20:48.704531+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f8782007d094c9c6bf9bc683",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location Minipelle 1T",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2402809097-location-minipelle-1t",
+      "price": 125.0,
+      "found_at": "2026-12-10T08:20:48.384629+00:00"
+    },
+    {
+      "id": "kubota-minigraver:6a695faa19724ebb0c4be123",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location minipelle 1T",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2362822179-location-minipelle-1t",
+      "price": 125.0,
+      "found_at": "2026-12-10T08:20:48.384604+00:00"
+    },
+    {
+      "id": "kubota-minigraver:180188e5ac743044469e8a0f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Nieuwe YANMAR SCHAEFF TC08 minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2191184382-nieuwe-yanmar-schaeff-tc08-minigraver",
+      "price": 12950.0,
+      "found_at": "2026-12-10T08:20:48.132339+00:00"
+    },
+    {
+      "id": "kubota-minigraver:0b4a767ea3f1c2b180045a63",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Opkapper Gezocht gevraagd minigraver  opknapper",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2459331761-opkapper-gezocht-gevraagd-minigraver-opknapper",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:47.665751+00:00"
+    },
+    {
+      "id": "kubota-minigraver:6a46a1f1f693f7cbc74cc3f3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (1)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2462008875-yanmar-sv08-2016-minigraver-2-graafbakken-1",
+      "price": 7950.0,
+      "found_at": "2026-12-10T08:20:47.354371+00:00"
+    },
+    {
+      "id": "kubota-minigraver:05d2dffbe771e73337665f31",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08 (2016) Minigraver 2 graafbakken (2)",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2462009458-yanmar-sv08-2016-minigraver-2-graafbakken-2",
+      "price": 7950.0,
+      "found_at": "2026-12-10T08:20:47.354365+00:00"
+    },
+    {
+      "id": "kubota-minigraver:d3a6fadc8c437ecb863ba2b3",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Yanmar SV08-1A Minigraver / Graafmachine / Minikraan",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2473875581-yanmar-sv08-1a-minigraver-graafmachine-minikraan",
+      "price": 7250.0,
+      "found_at": "2026-12-10T08:20:47.354350+00:00"
+    },
+    {
+      "id": "kubota-minigraver:225d1eabb0722d4cfb39f39f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "MINI PELLE YANMAR SV08_1C",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2463232460-mini-pelle-yanmar-sv08-1c",
+      "price": 11500.0,
+      "found_at": "2026-12-10T08:20:47.354324+00:00"
+    },
+    {
+      "id": "kubota-minigraver:03512eecb08225f9fd413d8f",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota K008-3 (2018) Minigraver 2 graafbakken",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-tuin-park-en-bosbouw/m2462011430-kubota-k008-3-2018-minigraver-2-graafbakken",
+      "price": 8450.0,
+      "found_at": "2026-12-10T08:20:46.715199+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f423409de97a12fd0383344a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U-10-5 / U10 - 5 graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2408566173-kubota-u-10-5-u10-5-graafmachine",
+      "price": 15950.0,
+      "found_at": "2026-12-10T08:20:46.359588+00:00"
+    },
+    {
+      "id": "kubota-minigraver:fe30f0e9b869eea732493908",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location mini pelle kubota u10 - 3 godets",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/overige-doe-het-zelf-en-bouw/m2408725274-location-mini-pelle-kubota-u10-3-godets",
+      "price": 145.0,
+      "found_at": "2026-12-10T08:20:46.359577+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2cd0ef350256f1ef0618b90d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver compleet met oprijwagen",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2444456443-minigraver-compleet-met-oprijwagen",
+      "price": 17250.0,
+      "found_at": "2026-12-10T08:20:46.359569+00:00"
+    },
+    {
+      "id": "kubota-minigraver:f0b5f762bac8537fe040e732",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota u10 Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2446087015-kubota-u10-minigraver",
+      "price": 6800.0,
+      "found_at": "2026-12-10T08:20:46.359558+00:00"
+    },
+    {
+      "id": "kubota-minigraver:2368758229f0ab9abbaefb06",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Location Mini Pelle Kubota U10-3 1150kg",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2449687225-location-mini-pelle-kubota-u10-3-1150kg",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:46.359550+00:00"
+    },
+    {
+      "id": "kubota-minigraver:83098ea81c8add1e0b32a02d",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Servo Minigraver Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2453884353-kubota-u10-3-servo-minigraver-graafmachine",
+      "price": 12950.0,
+      "found_at": "2026-12-10T08:20:46.359542+00:00"
+    },
+    {
+      "id": "kubota-minigraver:17e56396f9d4cb5093202923",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Minigraver – 471 Uur",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2454705364-kubota-u10-3-minigraver-471-uur",
+      "price": 14500.0,
+      "found_at": "2026-12-10T08:20:46.359535+00:00"
+    },
+    {
+      "id": "kubota-minigraver:66d9b9d1194914e9930a5a3e",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Minigraver Kubota U10-3 / Minikraan / Graafmachine",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-transport/m2458044064-minigraver-kubota-u10-3-minikraan-graafmachine",
+      "price": 0,
+      "found_at": "2026-12-10T08:20:46.359513+00:00"
+    },
+    {
+      "id": "kubota-minigraver:9d2e904dd0d87e1c6f8e58d8",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota u10-3 minigraver/graafmachine ergo bediening",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/machines-en-bouw-kranen-en-graafmachines/m2465942402-kubota-u10-3-minigraver-graafmachine-ergo-bediening",
+      "price": 11250.0,
+      "found_at": "2026-12-10T08:20:46.359506+00:00"
+    },
+    {
+      "id": "kubota-minigraver:02cfe7eaf6986feaad2ac10a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 Minigraver",
+      "url": "https://www.2dehands.be/v/zakelijke-goederen/overige-zakelijke-goederen/m2466177341-kubota-u10-3-minigraver",
+      "price": 12750.0,
+      "found_at": "2026-12-10T08:20:46.359498+00:00"
+    },
+    {
+      "id": "kubota-minigraver:8a7d6e59eb986b250b37548a",
+      "profile_id": "kubota-minigraver",
+      "profile_name": "Kubota / minigravers",
+      "title": "Kubota U10-3 2019",
+      "url": "https://www.2dehands.be/v/doe-het-zelf-en-bouw/gereedschap-overige-machines/m2475158363-kubota-u10-3-2019",
+      "price": 10500.0,
+      "found_at": "2026-12-10T08:20:46.359474+00:00"
     },
     {
       "id": "kubota-minigraver:8650122d834198360a7fb4b8",
